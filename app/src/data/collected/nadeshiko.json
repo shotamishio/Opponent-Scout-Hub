@@ -1,11 +1,11 @@
 {
   "category": "nadeshiko",
-  "generatedAt": "2026-12-09T23:22:29.235Z",
+  "generatedAt": "2026-12-10T14:13:23.888Z",
   "successCount": 37,
   "totalCount": 42,
-  "itemCount": 136,
-  "officialCount": 65,
-  "emptyCount": 8,
+  "itemCount": 135,
+  "officialCount": 67,
+  "emptyCount": 9,
   "coachCount": 40,
   "countries": {
     "AUS": {
@@ -76,7 +76,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T23:18:37.065Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 130,
       "federationUrl": "https://footballaustralia.com.au",
       "coach": {
@@ -98,8 +98,9 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:18:40.412Z"
-      }
+        "fetchedAt": "2026-12-10T14:09:35.036Z"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Afootballaustralia.com.au%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
     },
     "BAN": {
       "items": [
@@ -124,7 +125,7 @@
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PSktDX0JLMExRVVV4OUl1WXc2VTYydlpJVTdMVWdaa3luMUxsYmdzZl9PRXMtZWgzV3gyeDNQbElDZFVuM2FYZ0RXM0VBUQ?oc=5",
           "sourceName": "Bangladesh Sangbad Sangstha (BSS)",
           "sourceUrl": "https://www.bssnews.net",
-          "publishedAt": "2026-11-11T16:14:33.000Z",
+          "publishedAt": "2026-11-11T08:00:00.000Z",
           "tier": "T2"
         },
         {
@@ -144,9 +145,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:18:43.285Z",
+      "fetchedAt": "2026-12-10T14:09:37.959Z",
       "status": "ok",
-      "filteredOut": 155,
+      "filteredOut": 158,
       "federationUrl": "https://bff.com.bd",
       "coach": {
         "status": "ok",
@@ -158,11 +159,19 @@
         "bio": null,
         "federationUrl": "https://bff.com.bd",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:18:45.837Z"
+        "fetchedAt": "2026-12-10T14:09:40.528Z"
       }
     },
     "BRA": {
       "items": [
+        {
+          "title": "KC Current owners launch Brazil women’s soccer club",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3hfRGhoWWhBQUV6NllUT3ROSDVLQ1ptU1FfU2ZGNlk3SDJCV0dVdGFEMjJ6M0JKNWY3TUJOenNuUEJQMGEwczRZaHVzWjBQM003aExQTUJ6dHVnZDZBWkVFaDVnaWFZd2s4ZDNoOTRibjU3NDZmZDJneU4xMmE0b9IBhgFBVV95cUxOZkxJbFl6ZXpDQXpJa3lsUm03Wk9QSnp5SGRsd3FLWFRuMEc4akVhaVZPd1plczJyOUdCT0FoRGNhVTRQaW03bmxLc216N0llSjR2SWhuMWVTLVVqWkVuc3ZIUkRWYXU3X0QzbGRsX09ONU1UVkFVbE1OTjVCeDlibWdHMWg1dw?oc=5",
+          "sourceName": "FOX4KC.com",
+          "sourceUrl": "https://fox4kc.com",
+          "publishedAt": "2026-12-10T12:54:03.000Z",
+          "tier": "T2"
+        },
         {
           "title": "Nike gives Brazil’s women a white blank canvas",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3VwUzBuLUo0TmtiX3ZpeU9ZbXJvaDRnbmFLSHpyRWpabjZJbk1TYzh5TmpYdGRDQnJKRHdvRE1hU0NpbGdobll0TGRCS19HYmwtZS1JaERORUZma1AyRWVGa3Q5eDNaU1lmd01KS2NjNDZwd2J0TjlsdENXbDItZlFRaXpEZlIxaHZ1Z0dXbzA0am5YQkJzc01R?oc=5",
@@ -204,9 +213,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:18:48.566Z",
+      "fetchedAt": "2026-12-10T14:09:43.481Z",
       "status": "ok",
-      "filteredOut": 61,
+      "filteredOut": 49,
       "federationUrl": "https://cbf.com.br",
       "coach": {
         "status": "ok",
@@ -218,6 +227,14 @@
         "bio": "Arthur José Ribas Elias is a Brazilian football manager, currently in charge of the Brazil women's national football team.",
         "federationUrl": "https://cbf.com.br",
         "articles": [
+          {
+            "title": "Mexico U23 coach Vanessa Martínez completes FIFA mentorship under Brazil's Arthur Elias",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqaW81b2MxbWlUdmUtVDUxUGtjRzdPUW90eTBfSDhvSUhCSmoxSUhSMGZYblZUNDl1WHZPREFGUzdwVWh1LVA5STh6WEt4bEk?oc=5",
+            "sourceName": "懂球帝",
+            "sourceUrl": "https://m.dongqiudi.com",
+            "publishedAt": "2026-12-09T19:03:00.000Z",
+            "tier": "T2"
+          },
           {
             "title": "Arthur Elias hails squad opportunities and Brazil's second-half response",
             "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWNhMHRkOEItRDJYRzEtNTZmUGVjVmVJc0xnODRxSE9vM1FaUW5zcGNXNkw1a2hUeXp4UUY2TUZleENkSFFxLUxyUV9WbGlQYy14WGxFMU5lOFZQZk5NZmZtMFFtRVdlRGt5NzFuX1NadWNzTzNYUzBMVzZyVVpPVWtucDNKVmd6Z3djck80NmdwWU44eEhLbkxR?oc=5",
@@ -249,17 +266,9 @@
             "sourceUrl": "https://m.dongqiudi.com",
             "publishedAt": "2026-12-01T15:20:00.000Z",
             "tier": "T2"
-          },
-          {
-            "title": "Arthur Elias marks 50 Brazil women’s games: lessons, pride and motivation",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2NNS1phdWhmRnUxdi1wRExWak0tSS1LU2RiamZGb0NQblBJZXFMcEIzS0pxMFVwVEZqN1dGYTl6NVB5aFhlMVNiam5uS2FlSEFtUzRsbDB5LVZmVEpWWDd3dm43am9nZGpVWmVSeF9RVmc5ZVNGSDhxZm40aTJWeERqV0ZVU2dfMVQ0SjhqY0ttRWhyOG9IQzNES0FwaWE3aVQ2d1pn?oc=5",
-            "sourceName": "Yahoo Sports",
-            "sourceUrl": "https://sports.yahoo.com",
-            "publishedAt": "2026-11-30T08:00:00.000Z",
-            "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:18:52.442Z"
+        "fetchedAt": "2026-12-10T14:09:46.340Z"
       }
     },
     "CAN": {
@@ -329,7 +338,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:18:55.485Z",
+      "fetchedAt": "2026-12-10T14:09:49.438Z",
       "status": "ok",
       "filteredOut": 183,
       "federationUrl": "https://canadasoccer.com",
@@ -338,19 +347,11 @@
         "teamArticle": "Canada national football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Canada_national_football_team",
         "federationUrl": "https://canadasoccer.com",
-        "fetchedAt": "2026-12-09T23:18:56.724Z"
+        "fetchedAt": "2026-12-10T14:09:50.656Z"
       }
     },
     "CHN": {
       "items": [
-        {
-          "title": "China women's national football team vs Malawi women's national football team live stream",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XMkpTTTBERnMzWWllV1VUXzV2ZWdwS1BseGNvZ1o4VDRkX2hZQkJGck0zZElkbExNN1FIWGxXazV1bk80LWFINm5Pd0pRRXVO?oc=5",
-          "sourceName": "懂球帝",
-          "sourceUrl": "https://m.dongqiudi.com",
-          "publishedAt": "2026-12-04T11:35:00.000Z",
-          "tier": "T2"
-        },
         {
           "title": "Hongkonger Chan linked with vacant China women’s football head coach role",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSlh6WHN2X3A0NmYydmJrQjZ3RVhWMVlLVFc1dFhMMmd6TEN3UExYXy1NUEEzcC1PQTdQMkNCenZIME80UVpwMVVzLS1NQjBWN1hPQ1dpbmozNXZoRUk5V0UzWDRtMlNsTXNTUTVUUkxteXZhNzR5UXpwRGNKUlU1VUZ0OF9VSm9FOHRqVjNXS2s3blQxbTBSSEFlRGVzcTVodXhtV0dHd3NQaW92NjJ6d0NtamNXQU3SAbcBQVVfeXFMUHI5ZjBZdDQ2X1RtM3YwMG1mYUMySUhXeFlxM21LdUhjcTA5TS1FY2N6NEs4UnBMOUpTZ2U4eFJHeEo4b3RKTnJsS1hSbW9DSl8xcTlOb0MzR3ZuYjk1VVVINWdoSnJmTTU4Rm11VXUwVDRlWXotT3pTMFpGMnluR1kzelZuOXJlSE5PbWo3WGJid0p6RzZ4WEdkUDNLbTJxeUpUNVRzVVFIeTBmTF9HNWZNVEo0N18w?oc=5",
@@ -368,15 +369,15 @@
           "tier": "T2"
         },
         {
-          "title": "No successor named yet: China women's football boss leaves eight months before World Cup",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEE2dXZyQmhIcmVBREV2VzFUeDgzV0M1YWktV0ZIV1VLSDJXU1E3NHphTUhZSm5CZWtVY3VrSkRyQlJVQmF3TjloVmM3R2JFVkMtM2VIX3ZtcnZGdVhxa3NEczltRlUzQUw2R0gwS1BaVnlWcHh4Nml3V0hPU25NMTQ3djNQRGxIa3U5c1BnZTFkZ05TOEQzd2xmZUZZazNJRTYxSTZObFRrajZaZ2JCWXJiY0hSQQ?oc=5",
-          "sourceName": "RTL Today",
-          "sourceUrl": "https://today.rtl.lu",
+          "title": "China women's football boss leaves eight months before World Cup",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ma3I5TVE3NHVjY2daQi1SYVg0TTFIZEhEdXFzUWZ3RG5MR0xXa0dHQTlNVDRJVlE1U2Y3X0M4a1R1Q0V4elBHTEk1MFpXZw?oc=5",
+          "sourceName": "Bangladesh Sangbad Sangstha (BSS)",
+          "sourceUrl": "https://www.bssnews.net",
           "publishedAt": "2026-10-23T07:00:00.000Z",
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:18:59.388Z",
+      "fetchedAt": "2026-12-10T14:09:53.304Z",
       "status": "ok",
       "filteredOut": 51,
       "federationUrl": "https://thecfa.cn",
@@ -399,7 +400,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:19:03.200Z"
+        "fetchedAt": "2026-12-10T14:09:56.798Z"
       }
     },
     "COL": {
@@ -413,7 +414,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:05.846Z",
+      "fetchedAt": "2026-12-10T14:09:59.443Z",
       "status": "ok",
       "filteredOut": 27,
       "federationUrl": "https://fcf.com.co",
@@ -427,7 +428,7 @@
         "bio": "Ángelo Adolfo Marsiglia Olivares is a Colombian football manager who is currently the head coach of the Colombia women's national team.",
         "federationUrl": "https://fcf.com.co",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:19:08.401Z"
+        "fetchedAt": "2026-12-10T14:10:03.657Z"
       }
     },
     "ENG": {
@@ -497,7 +498,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:13.107Z",
+      "fetchedAt": "2026-12-10T14:10:08.112Z",
       "status": "ok",
       "filteredOut": 190,
       "federationUrl": "https://thefa.com",
@@ -511,6 +512,14 @@
         "bio": "Sarina Petronella Wiegman, also known as Sarina Wiegman-Glotzbach, is a Dutch football manager and former player who has been the manager of the England women's national team since September 2021. She is the first-ever men's or women's manager to reach five consecutive major international tournament finals.",
         "federationUrl": "https://thefa.com",
         "articles": [
+          {
+            "title": "England's 2027 Women's World Cup to-do list: Five issues Sarina Wiegman must solve",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnZWT0pRZDQ2d05ZRlRRc3VtdVVfSHdNVk1hU3BZVUpuMlZuTmZMOHFsQTA2dU9SMEl1NWJTQS1XZk9vUm9kUmFvT2xrQTNITnFVcUNtMm5zWF85azVrdHhQN2o3cDJ0OXBoSFFFNUZwM0JOTnZRMlhPY3F0OFIxMTdZR01rSkE4Y3lvVkZsQ2l0QQ?oc=5",
+            "sourceName": "ESPN",
+            "sourceUrl": "https://www.espn.com",
+            "publishedAt": "2026-12-10T07:20:00.000Z",
+            "tier": "T2"
+          },
           {
             "title": "Pitch to Pod: What does Sarina Wiegman need to do heading into Brazil 2027?",
             "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmhseDBWbU5yV3YzZk1hTzhDZEVLOGdyZTFmQ3VJamEwdjNQc1ZjN3ktV3JtS045S2l0NXIzcFBLMGhvVnFnMlcxb2RnTWh0WUV2UXJvbFd2UmNfZXpDdU4zd2VrNDlnRS1hdDZPNWFSRDlvaTQzSDBjN0swYTVQZ19BT0tSUHhvSG1XSHJQOW0zUkxXR0E0dndkY0ltOWlZT09uSC1GMHRoTTR5Q1luMU5ReHhZSDUwcFdFR2pkcm0?oc=5",
@@ -536,14 +545,6 @@
             "tier": "T2"
           },
           {
-            "title": "Ukraine 0 England 4: Sarina Wiegman’s side on brink of World Cup qualification - The Athletic",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMU12X3lLdUktMW10MzlNNW93dHNlX3hVSk1yYmd6MzF6SUd4dDZwT21ES2NSX3ZqYWZuQno0bXE4a3Y4SHpVbnREald3MFFNdDBFcjJpc0M5TV9KMGhWTHJILWJLcGZzUUZjUzFFWVpsSXZZanE3NWItZWFaX2NVbzZ5S1lLVG8wSWN1S29jY1ppcDNH?oc=5",
-            "sourceName": "The New York Times",
-            "sourceUrl": "https://www.nytimes.com",
-            "publishedAt": "2026-12-01T20:50:29.000Z",
-            "tier": "T2"
-          },
-          {
             "title": "Sarina Wiegman warns ‘job’s not done’ after 4-0 win over Ukraine",
             "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHlRSTNnXzF1VnNBYWxzZ3hVZjR3cG14N2RRdmxvRkN5MGdDeS1TbmJtTUdobHI3UU1BUFNMbWFEZ0ljYmRFZlNNR21Yck5yUlpybVB4S3I2NjdkeG92clpZcjRFNDNOTkhBNEFZR0dOWjJzT1FDZjREUWl4ODFWWjlHQWdpTDZYNERPQlZpVVFVQWF1RG8tNVJBaHU1Ylp0b0FOeVU4U0ZXYk8zZU9VQ18xMEZLMkMydUFEcVBzZmJVYUF5U3d3?oc=5",
             "sourceName": "The Irish News",
@@ -552,7 +553,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:19:16.193Z"
+        "fetchedAt": "2026-12-10T14:10:11.196Z"
       }
     },
     "ESP": {
@@ -580,11 +581,19 @@
           "sourceUrl": "https://rfef.es",
           "publishedAt": "2026-11-04T10:58:02.000Z",
           "tier": "T1"
+        },
+        {
+          "title": "Investors pull out of €55m deal for Spain’s women’s football league — Channel NewsAsia",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTjM3T1VWS2RzeWVpTTVBZmw5ZHVhOWlPRm1WREdCLTJDazI4eE0wSDlLVlBNQmdGSjJoZ2EwWVRzWW9sYnB4OVRxWU52akVTMGpoSV9rZEpNNDdZSnhDZHlZdVFYWU5ZWVB4eXMwSEk0QmVZNS1PcmRUS0xOYVJZaDNiOC1OWXA0TzgxR3J6UVVJaGF1WFIwdkpiUFZxLUZfWmo1NTVLUHBnNU45Q18wdnVGZnV6TVBobVM4YUI4ZDNmOFVmQ1E?oc=5",
+          "sourceName": "UA.NEWS",
+          "sourceUrl": "https://ua.news",
+          "publishedAt": "2026-12-02T19:31:19.000Z",
+          "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:20.624Z",
+      "fetchedAt": "2026-12-10T14:10:15.481Z",
       "status": "ok",
-      "filteredOut": 193,
+      "filteredOut": 194,
       "federationUrl": "https://rfef.es",
       "coach": {
         "status": "ok",
@@ -621,29 +630,29 @@
             "tier": "T2"
           },
           {
+            "title": "Sonia Bermúdez: \"Es normal que nos tachen de favoritas para el Mundial\"",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1lHdHdRcnlFdkl1LXBrVUZVN2tiVXJDclRoODFhUTJxOXdiWmx6WVotaWFQT3lnVF8zeFE4eDVlb0VyZmp2N1VQa2traUktWnRmellOelNFdzdpU05Od00xTC12YnJaOVFJd0h0VG02QXc3dTVUYWpLMy0wbFFKdWFrWlF3WFZpSE1tY1ZGWGpKeGJvZ3NsYXdKMUJ0Y1hVZ2toUGpjSlRYODlnSUgw?oc=5",
+            "sourceName": "OneFootball",
+            "sourceUrl": "https://onefootball.com",
+            "publishedAt": "2026-11-28T08:00:00.000Z",
+            "tier": "T2"
+          },
+          {
             "title": "Sonia Bermúdez to name Spain squad for Chile and Venezuela friendlies on 20 November",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00dmc3UWlkN0tDdlBacmI4UUMtY09uRkk4dW1tMjNRb1hldm5CYWVmaHRFNVI2X3EyVjhIMlVndzJGS0RWUlk1Yk9veEZlUjA?oc=5",
             "sourceName": "懂球帝",
             "sourceUrl": "https://m.dongqiudi.com",
             "publishedAt": "2026-11-14T18:17:00.000Z",
             "tier": "T2"
-          },
-          {
-            "title": "Sonia Bermúdez to Announce Squad for Chile and Venezuela Matches on Friday 20 November",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVEtZWR0cVNQMUljZmRpMDR2QlpRT0JBa2FzeGlqY3BvWnRTTmVMS1JqV1JZX1FOUDUwN1otcjU4Z2pMLU56b0JXWThyRnBaWHlNNTNMX2RjV3JINFM3MlNEQm1QeFIyV3ZPckwyaFphRUZRYTVQdWxKNmxVWXZ3bUxuZmtpNjdhZENBLVBxcjdVeE5ZcUd4SmlCREQteFpfai1jd2VlRWR4QlJSeHloVXB6ZEo?oc=5",
-            "sourceName": "RFEF",
-            "sourceUrl": "https://rfef.es",
-            "publishedAt": "2026-11-12T18:53:06.000Z",
-            "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-09T23:19:23.590Z"
+        "fetchedAt": "2026-12-10T14:10:18.363Z"
       }
     },
     "FRA": {
       "items": [],
       "fetchedAt": "2026-12-09T23:19:27.078Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 138,
       "federationUrl": "https://fff.fr",
       "coach": {
@@ -656,8 +665,9 @@
         "bio": "Laurent Pierre Bonadei is a French football coach and former player who is currently the head coach of the France women's national team.",
         "federationUrl": "https://fff.fr",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:19:29.879Z"
-      }
+        "fetchedAt": "2026-12-10T14:10:22.833Z"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22France%20women's%20national%20team%22%20OR%20%22France%20women's%20national%20football%20team%22%20OR%20%22France%20women's%20football%22%20OR%20%22France%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
     },
     "GER": {
       "items": [
@@ -726,9 +736,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:32.870Z",
+      "fetchedAt": "2026-12-10T14:10:25.771Z",
       "status": "ok",
-      "filteredOut": 133,
+      "filteredOut": 132,
       "federationUrl": "https://dfb.de",
       "coach": {
         "status": "ok",
@@ -765,11 +775,19 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:19:35.711Z"
+        "fetchedAt": "2026-12-10T14:10:28.653Z"
       }
     },
     "IND": {
       "items": [
+        {
+          "title": "Welspun World comes on board as Development Partner of Indian Women's League",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTlFUcHFqVHA0alJ1T2I1WVoyVlIyRndEZTZtSlVkZ19IejE4aVlFLXBNdXlucnN6YUJFT19GSjJzdEV1SVo5WUhLdnF6TElkdW10VWk0SnhMdUJkampxb0dQcXFWMldNWGFneG5rSzJQbDRwTjdfMnRhXzhvZ2lfYkx1NFBRVW5XTXBlRWxYUlFEYUphUmJBVUlBemJ2TkYzLWFSZVhESUVMUkdU?oc=5",
+          "sourceName": "AIFF",
+          "sourceUrl": "https://www.the-aiff.com",
+          "publishedAt": "2026-12-10T09:45:42.000Z",
+          "tier": "T1"
+        },
         {
           "title": "Nivetha Ramadoss named AFC Women's Youth Coach of the Year",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVc0NElTRmxlT18xWjVDWHphdXo4T0UyZXl3LTFRN1ZfdGZ6cU9xTFk1RFdTR1JXM3pwX2JHZmE5RW8yUEdHenUyblJOZE9ZbEczNnduaU53ZWRsYm5qdjR1LUxEemZpMWNUcGNLbVRkdU82MERUcFVOTEM2SGpqX1JTZXpVMTB5dFhQWk9ENkNhMWZk?oc=5",
@@ -803,7 +821,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:38.635Z",
+      "fetchedAt": "2026-12-10T14:10:31.437Z",
       "status": "ok",
       "filteredOut": 145,
       "federationUrl": "https://the-aiff.com",
@@ -817,12 +835,12 @@
         "bio": "Crispin Chettri is an Indian football manager and former footballer, who is currently serving as the head coach of the India women's national football team. He also served as the head coach of the Indian women's club Odisha. He has also represented India at the youth level internationally.",
         "federationUrl": "https://the-aiff.com",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:19:41.363Z"
+        "fetchedAt": "2026-12-10T14:10:34.161Z"
       }
     },
     "IRN": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:19:44.253Z",
+      "fetchedAt": "2026-12-10T14:10:37.252Z",
       "status": "ok",
       "filteredOut": 100,
       "federationUrl": "https://ffiri.ir",
@@ -853,7 +871,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:19:46.941Z"
+        "fetchedAt": "2026-12-10T14:10:40.028Z"
       }
     },
     "JOR": {
@@ -867,9 +885,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:49.540Z",
+      "fetchedAt": "2026-12-10T14:10:42.717Z",
       "status": "ok",
-      "filteredOut": 10,
+      "filteredOut": 9,
       "federationUrl": "https://jfa.jo",
       "coach": {
         "status": "ok",
@@ -881,7 +899,7 @@
         "bio": "Lamia Boumehdi is a Moroccan football manager and former player who is the head coach of the Jordan women's national team. She played as a attacker and has captained the Morocco women's national team.",
         "federationUrl": "https://jfa.jo",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:19:52.157Z"
+        "fetchedAt": "2026-12-10T14:10:45.251Z"
       }
     },
     "KOR": {
@@ -901,27 +919,11 @@
           "sourceUrl": "https://news.sbs.co.kr",
           "publishedAt": "2026-12-09T01:19:13.000Z",
           "tier": "T2"
-        },
-        {
-          "title": "South Korea's women's soccer team loses 3-1 to Belgium despite Kang Chae-rim goal",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rTExYbVFwSHpod0pOWk9wdlZtSDhabXZ4NlRaODUwTG16QXhFUFZ5Ykh2UUJLbGpuQ3IzbHoxUUhBME56ODh0MFJYNnhQc1N5eHl4UWlIRQ?oc=5",
-          "sourceName": "The Korea Herald",
-          "sourceUrl": "https://www.koreaherald.com",
-          "publishedAt": "2026-12-02T02:22:33.000Z",
-          "tier": "T2"
-        },
-        {
-          "title": "\"We conceded two goals in three minutes\": South Korea women's national football team falls 1-3 to Belgium despite equalizer from substitute Kang Chae-rim",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1UFliWF9ybmxzNUlfUEJkQWRUazlKTm4xcFZXcEc3Z1FjVEcySVdlSUZzMUFmMzlPNV9NRVM5elh2SHVhVFczbEt5WEhNV1h3TXctX29NOTdxRjFTM3kyZWoxRFY5aTdYMTZtbnpKREpKRzVhMDFtY3JB?oc=5",
-          "sourceName": "스타뉴스",
-          "sourceUrl": "https://www.starnewskorea.com",
-          "publishedAt": "2026-12-01T18:01:45.000Z",
-          "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:19:54.843Z",
+      "fetchedAt": "2026-12-10T14:10:48.009Z",
       "status": "ok",
-      "filteredOut": 23,
+      "filteredOut": 22,
       "federationUrl": "https://kfa.or.kr",
       "coach": {
         "status": "ok",
@@ -950,14 +952,14 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:19:58.028Z"
+        "fetchedAt": "2026-12-10T14:10:50.790Z"
       }
     },
     "MAS": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:20:00.762Z",
+      "fetchedAt": "2026-12-10T14:10:53.467Z",
       "status": "ok",
-      "filteredOut": 109,
+      "filteredOut": 110,
       "federationUrl": "https://fam.org.my",
       "coach": {
         "status": "ok",
@@ -969,7 +971,7 @@
         "bio": null,
         "federationUrl": "https://fam.org.my",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:03.685Z"
+        "fetchedAt": "2026-12-10T14:10:56.202Z"
       }
     },
     "MEX": {
@@ -1031,9 +1033,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:20:06.330Z",
+      "fetchedAt": "2026-12-10T14:10:58.833Z",
       "status": "ok",
-      "filteredOut": 44,
+      "filteredOut": 43,
       "federationUrl": "https://fmf.mx",
       "coach": {
         "status": "ok",
@@ -1086,14 +1088,14 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:20:09.364Z"
+        "fetchedAt": "2026-12-10T14:11:01.625Z"
       }
     },
     "MYA": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:20:11.962Z",
+      "fetchedAt": "2026-12-10T14:11:04.269Z",
       "status": "ok",
-      "filteredOut": 18,
+      "filteredOut": 19,
       "federationUrl": "https://myanmarfootball.org",
       "coach": {
         "status": "ok",
@@ -1105,14 +1107,14 @@
         "bio": "Colin Bell is an English football manager and former player, who is the current manager of Myanmar women. He previously coached the South Korea women's national team when he led the team to the 2022 Women's Asian Cup where his team finished runner ups to China. He earned reputation when he won the 2014–15 UEFA Women's Champions League with 1. FFC Frankfurt.",
         "federationUrl": "https://myanmarfootball.org",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:14.919Z"
+        "fetchedAt": "2026-12-10T14:11:07.692Z"
       }
     },
     "NED": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:20:17.739Z",
+      "fetchedAt": "2026-12-10T14:11:10.381Z",
       "status": "ok",
-      "filteredOut": 42,
+      "filteredOut": 43,
       "federationUrl": "https://knvb.nl",
       "coach": {
         "status": "ok",
@@ -1124,7 +1126,7 @@
         "bio": "Arjan Veurink, is a Dutch football coach who serves as the Manager of the Netherlands women's national team. He previously served as the head coach of FC Twente women and assistant coach of the Netherlands women's national football team.",
         "federationUrl": "https://knvb.nl",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:20.569Z"
+        "fetchedAt": "2026-12-10T14:11:13.227Z"
       }
     },
     "NGA": {
@@ -1170,9 +1172,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:20:23.604Z",
+      "fetchedAt": "2026-12-10T14:11:16.322Z",
       "status": "ok",
-      "filteredOut": 144,
+      "filteredOut": 143,
       "federationUrl": "https://thenff.com",
       "coach": {
         "status": "ok",
@@ -1201,6 +1203,14 @@
             "tier": "T2"
           },
           {
+            "title": "Super Falcons: Augustine Eguavoen Names 24-Player Squad for Algeria Friendly Double-Header",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOVlEZGo5RzlWeTFlZmFBdFZ1dHJOblFhN0FPOW5yRWZDcjNBVE5GajU1eUhvZXRFRlBfekc0bUppZXhrWk5NZThOQ2hrU3o1NXVONTU1NzlpTF9zWEo5eWlKUHNGb09mSzg2SVdwVzYydFp5Y1pldnBzOXlfNGpLcHRDdmM0RXVSSzVrYWhUSVh6WWpUZEI3VDhDd1hwdzNISmdMNkhad2FGV29BbjBfbW0xbXJQM3lmQ0I4?oc=5",
+            "sourceName": "Dailysports",
+            "sourceUrl": "https://dailysports.net",
+            "publishedAt": "2026-11-27T08:50:05.000Z",
+            "tier": "T2"
+          },
+          {
             "title": "International Friendlies: Eguavoen picks Nnadozie, Oshoala, 22 others for Algeria – The NFF Official Website",
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanZ6THNWRkFRZlpuSnZxNnhQa3hSTk9IYWlEN3J4bGtySUxiR2N0dm9ibnlwTWEzRW1qZWU4V2hZQ01JMDBwU1h3NmhqRUU0XzJ1YlB4T0Z6aWJHQkd5X0U4VnR0T1dIeUsxaXczQTJEYVNadFdHOGlReThILUpURFd5ODczOWE0YVUyeTdwTlJxUmNRcXNCdHdCZFIxQVE?oc=5",
             "sourceName": "Nigeria Football Federation (NFF)",
@@ -1217,7 +1227,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:20:26.461Z"
+        "fetchedAt": "2026-12-10T14:11:19.232Z"
       }
     },
     "NZL": {
@@ -1256,7 +1266,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T23:20:29.534Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 136,
       "federationUrl": "https://nzfootball.co.nz",
       "coach": {
@@ -1294,8 +1304,11 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:20:32.205Z"
-      }
+        "fetchedAt": "2026-12-09T23:20:32.205Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Michael%20Mayne%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22New%20Zealand%20women's%20national%20team%22%20OR%20%22New%20Zealand%20women's%20national%20football%20team%22%20OR%20%22New%20Zealand%20women's%20football%22%20OR%20%22New%20Zealand%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
     },
     "PHI": {
       "items": [
@@ -1324,9 +1337,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:20:35.287Z",
+      "fetchedAt": "2026-12-10T14:11:26.201Z",
       "status": "ok",
-      "filteredOut": 137,
+      "filteredOut": 136,
       "federationUrl": "https://pff.org.ph",
       "coach": {
         "status": "ok",
@@ -1363,14 +1376,16 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:20:38.700Z"
+        "fetchedAt": "2026-12-09T23:20:38.700Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Mark%20Torcaso%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
       }
     },
     "PRK": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:20:40.233Z",
+      "fetchedAt": "2026-12-10T14:11:30.552Z",
       "status": "ok",
-      "filteredOut": 18,
+      "filteredOut": 19,
       "federationUrl": null,
       "coach": {
         "status": "ok",
@@ -1382,7 +1397,7 @@
         "bio": null,
         "federationUrl": null,
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:42.794Z"
+        "fetchedAt": "2026-12-10T14:11:33.065Z"
       }
     },
     "SWE": {
@@ -1396,7 +1411,7 @@
           "tier": "T2"
         },
         {
-          "title": "Scotland Women vs Sweden women's national football team live stream",
+          "title": "Scotland Women – Sweden women's national football team (0-2): full-time score · stats & highlights",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zbzBLdmF6YnQ2WFNLbjNpOEREMmFzOHJsQ3laRzQ1YmRiSmRoQ05uRXU0OUZtZFdfMENkNWRZMWxtQ2VKYTdvaTdRMExickEz?oc=5",
           "sourceName": "懂球帝",
           "sourceUrl": "https://m.dongqiudi.com",
@@ -1412,9 +1427,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:20:45.796Z",
+      "fetchedAt": "2026-12-10T14:11:35.980Z",
       "status": "ok",
-      "filteredOut": 33,
+      "filteredOut": 34,
       "federationUrl": "https://svenskfotboll.se",
       "coach": {
         "status": "ok",
@@ -1426,7 +1441,7 @@
         "bio": "Tony Gustavsson is a Swedish professional football manager and former player who is the head coach of the Sweden women's national team.",
         "federationUrl": "https://svenskfotboll.se",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:48.866Z"
+        "fetchedAt": "2026-12-10T14:11:39.259Z"
       }
     },
     "THA": {
@@ -1440,9 +1455,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:20:51.579Z",
+      "fetchedAt": "2026-12-10T14:11:41.915Z",
       "status": "ok",
-      "filteredOut": 10,
+      "filteredOut": 11,
       "federationUrl": "https://fat.or.th",
       "coach": {
         "status": "ok",
@@ -1454,7 +1469,7 @@
         "bio": "Natipong Sritong-In is a Thai-French football manager and former player who played as a striker. He is the head coach of the Thailand women.",
         "federationUrl": "https://fat.or.th",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:54.619Z"
+        "fetchedAt": "2026-12-10T14:11:44.556Z"
       }
     },
     "TPE": {
@@ -1468,9 +1483,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:20:57.288Z",
+      "fetchedAt": "2026-12-10T14:11:47.325Z",
       "status": "ok",
-      "filteredOut": 17,
+      "filteredOut": 16,
       "federationUrl": "https://ctfa.com.tw",
       "coach": {
         "status": "ok",
@@ -1482,49 +1497,41 @@
         "bio": "Patrick De Wilde is a Belgian football coach.",
         "federationUrl": "https://ctfa.com.tw",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:20:59.948Z"
+        "fetchedAt": "2026-12-10T14:11:49.932Z"
       }
     },
     "USA": {
       "items": [
         {
-          "title": "Everything You Need to Know About the 2027 FIFA Women’s World Cup Draw",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX19VVnpObkxuTE1nd1FpM0xEVkNhSWNmcmxocXlwaFVuMDdTQzgtQTkyYms5amcxaEU0RmhNcnhmUlo3eGpEU1V2TGlwM3pwT2ZxWFlsaDBlV3ZJVUlxTk1mMFNRdTY2N210cFlHRlQ3b3BqX3NFX0Q1bmo3NlROMHRubzVzRFhwOEJINV8yMFFMc0xTelBqeDRBYmlYbWhWNm03R3R2ekZBV25s?oc=5",
-          "sourceName": "US Soccer",
-          "sourceUrl": "https://www.ussoccer.com",
-          "publishedAt": "2026-12-09T18:25:47.000Z",
-          "tier": "T1"
-        },
-        {
           "title": "Insiders Women's World Cup Ticket Information",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40czd1T3RFNElSN01VSUpleTg5NWp6cFlQbGdzVDQ4bnpjUFhva1FVTDBESTNRcWZ5SUJYajlfNGwtUWR6R0VxSWwtajhuNUViRHV5dTBsaTNtR1NDbmtQRlhvTUJSTUI3dUFFWWR1dFRRQXdlUFdWcUpTWFpFMGM?oc=5",
           "sourceName": "US Soccer",
           "sourceUrl": "https://www.ussoccer.com",
-          "publishedAt": "2026-12-07T18:56:03.000Z",
+          "publishedAt": "2026-12-10T04:29:38.000Z",
           "tier": "T1"
         },
         {
-          "title": "USWNT vs. Uruguay | Q2 Stadium - Austin, TX | Apr 24, 2027",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ193c1MwMEZZa2pobU5CQ3hubEVWQ3dLT2lzakZoaVVvMEpPMGJYYXM3TjhYQklhSEhIRDBJQ25mZjJ4YVpueDdXT3N6VnRuNHM5Unl5TmlpejFwWVd0N1d4NXhvajVZMFo5RW4zOTR2TE9xYjVhTEEyRzA1SmlMbFp4QUhOMmFiMGQ5akNFSVcyMXlPVUNUekRLWnZQNjVYcGo3bE1Ic3dwenBBSk5YWGMySm5zZGc3cFJETnFfYTN1eXREOERvTzYtR21STjF6LUYwVW9GVnNxcWpwWjNYTi1n?oc=5",
+          "title": "2027 FIFA Women's World Cup",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NmxEdGxIMUFlQXRyLVRKMHk4TU9Xdzg4RWNaUS1PTG45TGVWNEtNeE5nWEFQM1RjNkFoc0tnUG94TzNHcTJvZmhfYk5lRnhpcmxBZEVWcmZWYVY0QUlxUkQ1dEhsU2FWdnI5Uk1BS04?oc=5",
           "sourceName": "U.S. Soccer",
           "sourceUrl": "https://www.ussoccer.com",
-          "publishedAt": "2026-12-07T16:08:44.000Z",
+          "publishedAt": "2026-12-09T23:00:11.000Z",
+          "tier": "T1"
+        },
+        {
+          "title": "Everything You Need to Know About the 2027 FIFA Women’s World Cup Draw",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGttalV0a1JpdzFNMFV2dGFwOGhmSzFtZGt3bTNMblZBVzZHTlFwS0NWaXJGOUYtWmpUR0JuYXRNaldnT2pJWk1maDJfM1JEc3dKR1lsVWxOTEdlZlhlblIyRzFFekkyYUx6TzRNR1lxYzN0R2FhVHhLT3BVeTF0Ylc4WE90a2k0dkZqUHpUOUlvbjk1V0NBdmZESDNxeHJZU3dhQVcxRQ?oc=5",
+          "sourceName": "US Soccer",
+          "sourceUrl": "https://ussoccer.com",
+          "publishedAt": "2026-12-09T18:25:47.000Z",
           "tier": "T1"
         },
         {
           "title": "USWNT vs. Nigeria | Snapdragon Stadium - San Diego, CA | Apr 18, 2027",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNUczWjhtSk9fb2l1dFhfNkpuLU5QNDBORWRCR0NzY2M5UVR5VjNXZnBRckhrTjlhc3dDWVFBMEp6bDA2cGVZUlIxVGhnM0NyTEhTMW12c0dBdUxXV05qWXg2bk8tSXkyVGFZQnZHbUZqb2swN3BYUl90MFRLc0o2NGhmUU5oaHhQa1NUZG5ocjY1Y2xfU1NsUEs5M1lwRlNMVnMyUFFFOXdUVkRsMmVmR29QUS1TN1F2STQ5QkdEV3J6Ukw5cEFhdnpGRHlQVUhqd2VkS1NOQ3ozSzJfWVFiNVZLcmtQbzB0TDFMQQ?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://www.ussoccer.com",
           "publishedAt": "2026-12-07T16:08:34.000Z",
-          "tier": "T1"
-        },
-        {
-          "title": "First Three Matches On the Road to Brazil Announced as the U.S. Women's National Team Will Play Nigeria Twice and Uruguay Once in April",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDFrTm9JenRWaHYyb0VxbFZQM0dERGZHSDZlbE1UdzhjNzZ1Q0FZQS1uR3BIcWNpOHdOdklBLW9oS3Z6ZDRzelhDRUJEa0RfRkRIckpDNlRjd0hxSENHUlk2SmxMNldXQzZLV3VBM3VoTVU4NmZqMDlXampRb3RQUWw3bFJTMnZzTF9JZGJNQjN5Uko5ZFp5Z1JSVHBRQmxqZWJMRzBvV05hT1F0R00yYmtWWQ?oc=5",
-          "sourceName": "US Soccer",
-          "sourceUrl": "https://ussoccer.com",
-          "publishedAt": "2026-12-06T08:00:00.000Z",
           "tier": "T1"
         },
         {
@@ -1538,7 +1545,7 @@
         {
           "title": "USWNT vs. Mexico | Shell Energy Stadium - Houston, Texas | Dec. 5, 2026",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeG1zUkNQZUtyOEQ5ZTBUZ0pFX21va1JTaHhfTURVQTVQMVIzQUZPb3ZpcHVIQ1dHYUU3Mkc5eHZRTUw5SkN2eEtSX0pPVWRUaEJiWkdoZ1p5alU4WGZQalphRnpLQmQxalgxSGVmUzU2WHFJV2t6d0MxcUNkRlBsZ3JvLTBta1lJWVk0QnduX1FiWGJ0NHVXQUxPZ0FYUmNTZnh4aF9wOUZxNjliYVlKaUZGeDBweXVqVThvMzM4S2xzQnY5QzVuZWhSY2hubnJvQzczLXRseE5hbDYxRk40V0NfM1dtMDY5RjZITWJB?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://www.ussoccer.com",
           "publishedAt": "2026-12-05T08:00:00.000Z",
           "tier": "T1"
@@ -1546,22 +1553,30 @@
         {
           "title": "Heaps Emphasizes Standards, Accountability as USWNT Looks to Respond to Jamaica Loss",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS2h4bVRyQmMyVTRHZ1MzdU1HblZpYUtuMTZNanNjaExNSkxRMklrWFc0bG1Pc2NqSFhwa3NDYnRyc0hxNFhsMWJOMzlFVzNNaXhMbGh3eEl1TGFWQTlTWFZOVGhrQ2ZNcWVlbHJVdmFvVnJiVUFMSnA3SUZ0Q3NXVk90OTNhNkc0TUhwRXRJMkllZTFFQnRnTlBvcFZnNmpDSndMWWluelZnT3dVblpFbUI3VWFLdmh3dVFTNDVfLVk5dHhCVmxaMzNMbk1SdnNrMG1R?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://www.ussoccer.com",
           "publishedAt": "2026-12-04T02:48:02.000Z",
           "tier": "T1"
+        },
+        {
+          "title": "National Women's Soccer League",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3ZvN29iN3l0Rm5Hb0N0RkYwRnp6TXFJUDV0S3otTmF1NDluSE9hVG1EdjU2QmU5MUcxdmRxRlc4X3lzbF9raC1fWmNNZzBTb1l4YlJtQmt1Z3M2V052VXlZZ056NWRlbXhrQndDbjZ0RktSdk1YaE5obi1EODlsNjlsWjA5WnpuNkpkMEZB?oc=5",
+          "sourceName": "US Soccer",
+          "sourceUrl": "https://www.ussoccer.com",
+          "publishedAt": "2026-12-03T17:01:09.000Z",
+          "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-09T23:21:03.068Z",
+      "fetchedAt": "2026-12-10T14:11:53.033Z",
       "status": "ok",
-      "filteredOut": 151,
+      "filteredOut": 148,
       "federationUrl": "https://ussoccer.com",
       "coach": {
         "status": "no_coach_listed",
         "teamArticle": "United States women's national football team",
         "teamUrl": "https://en.wikipedia.org/wiki/United_States_women's_national_football_team",
         "federationUrl": "https://ussoccer.com",
-        "fetchedAt": "2026-12-09T23:21:04.295Z"
+        "fetchedAt": "2026-12-10T14:11:54.301Z"
       }
     },
     "UZB": {
@@ -1575,9 +1590,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:21:06.840Z",
+      "fetchedAt": "2026-12-10T14:11:56.798Z",
       "status": "ok",
-      "filteredOut": 26,
+      "filteredOut": 25,
       "federationUrl": "https://uzfa.uz",
       "coach": {
         "status": "ok",
@@ -1589,19 +1604,11 @@
         "bio": "Kotryna Kulbytė is a Lithuanian UEFA PRO-level football coach who currently leads the Uzbekistan women's national team. She also worked as football analyst, coaches instructor.",
         "federationUrl": "https://uzfa.uz",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:21:09.437Z"
+        "fetchedAt": "2026-12-10T14:11:59.380Z"
       }
     },
     "VIE": {
       "items": [
-        {
-          "title": "Phuong Tan Khanh U13 Girls Crown Champions of the 2nd U13 Girls’ Festival 2026",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWR1dEMwRUltbllRQm5UWHdDRkR4cWZHU2hJZXVjbUN3OEw2Z0ptc2x2R3pvWW16MlExd3RSdGhfdzhvY3FWRGdxdjlsbXhfcEJJSnJjdlhZUVA1ZnVQdGZIbjBSRkMtS3dkdmJfbWlXM2xpaEdhc1hCd09YWmQwaW9JTUsyS0Q2UUVXZWtRbHRneVV6UUxtZzhkb0IwMXJU?oc=5",
-          "sourceName": "VFF",
-          "sourceUrl": "http://en.vff.org.vn",
-          "publishedAt": "2026-12-07T08:18:39.000Z",
-          "tier": "T1"
-        },
         {
           "title": "Vietnam Women’s National Team maintain 37th place in FIFA World Ranking",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakx3T3JBNDFlN29lbGVodThldHpxN3FtQ1V1d2xfaUlZcTZFdm9xcG9nOTZ6VVV1N01YS01IWlM1c0wyWi1ZVHB2eFppbTI1dEJQejVNZ08wOU8yMzJyZGRzNnBkdHphQmJjV1JLcGU1dnlDVXZPWVlkd2FBNXVTWHFsNDlELUp0cE5QcHJfT1E5MVJ6VXUw?oc=5",
@@ -1611,7 +1618,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-09T23:21:12.346Z",
+      "fetchedAt": "2026-12-10T14:12:02.207Z",
       "status": "ok",
       "filteredOut": 115,
       "federationUrl": "https://vff.org.vn",
@@ -1634,11 +1641,19 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:21:14.968Z"
+        "fetchedAt": "2026-12-10T14:12:05.114Z"
       }
     },
     "ARG": {
       "items": [
+        {
+          "title": "Argentina women beat Germany 2-1, close year with 1,500-piece puzzle tradition",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rVUU4alU0Rmhvc2dYeDd6S3BiOTVCby00Ny03QWdLY0ExMnpwYkhaR0NPb2NVUFpfbGRMREFkOTh4dVdDSngzZk5nb0RDN1E?oc=5",
+          "sourceName": "懂球帝",
+          "sourceUrl": "https://m.dongqiudi.com",
+          "publishedAt": "2026-12-05T06:19:00.000Z",
+          "tier": "T2"
+        },
         {
           "title": "Argentina women's national football team – Uruguay women's national football team match (2-1) – score · stats & highlights | Friendly | All Football",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtVDdlZFJZS0ZOOXRKWDVmb0J5WjM0TV9OeDBOV0RFSzhrclAtZE95UTBPNlhmZTVySEl6NUd2b1JIa0JnT3VhYk9xLW03Q2hm?oc=5",
@@ -1656,7 +1671,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:21:17.736Z",
+      "fetchedAt": "2026-12-10T14:12:07.772Z",
       "status": "ok",
       "filteredOut": 24,
       "federationUrl": "https://afa.com.ar",
@@ -1670,7 +1685,7 @@
         "bio": "Germán Darío Portanova is an Argentine football manager and former player. He has played as a midfielder for clubs of Argentina, Chile, Paraguay and Spain. He currently manages the Argentina women's national team.",
         "federationUrl": "https://afa.com.ar",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:21:20.366Z"
+        "fetchedAt": "2026-12-10T14:12:10.383Z"
       }
     },
     "AUT": {
@@ -1684,9 +1699,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:21:22.960Z",
+      "fetchedAt": "2026-12-10T14:12:12.953Z",
       "status": "ok",
-      "filteredOut": 51,
+      "filteredOut": 48,
       "federationUrl": "https://oefb.at",
       "coach": {
         "status": "ok",
@@ -1698,7 +1713,9 @@
         "bio": "Lars Søndergaard is a Danish professional football manager and former player who last worked as manager of the Denmark women's national team.",
         "federationUrl": "https://oefb.at",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:21:26.590Z"
+        "fetchedAt": "2026-12-09T23:21:26.590Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Lars%20Sondergaard%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
       }
     },
     "CMR": {
@@ -1720,11 +1737,11 @@
           "tier": "T2"
         },
         {
-          "title": "Turkey women's national football team vs Cameroon women's national football team live stream",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTbGdWTl83Q2t1dkZuUkVrenY2bVVHS2dNcVA5Q1o4VzNoV2VnMkhpM2ZnSU9YMmdyTmtKdy12YXlVVXdMb2Q2eXByRHJOZWpz?oc=5",
-          "sourceName": "懂球帝",
-          "sourceUrl": "https://m.dongqiudi.com",
-          "publishedAt": "2026-12-01T11:48:25.000Z",
+          "title": "Cameroon’s Nyadjou beats Nigeria’s Adegbuyi to CAF Young Women’s Player award",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNS1vTEFmNVRReFlNLUhZZncxUGRTXzNmYlliNFhzMVBXSDJZRVlhRFhDZVJtVG51NEZUcnZDTXBPU2lTejRJUDZaZmJLYjBvVTYzdndVcmczbGZRRi1oWWZDOVI0YmNMSllseTh6bExmNTJlT2tjQ3U1VnVuRzdqLTdYRGhSU29JVEZOVkliSjRZMG5ubGpSQXZUT2M?oc=5",
+          "sourceName": "Blueprint Newspapers",
+          "sourceUrl": "https://blueprint.ng",
+          "publishedAt": "2026-12-02T19:41:03.000Z",
           "tier": "T2"
         },
         {
@@ -1736,8 +1753,8 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T01:48:20.136Z",
-      "status": "stale",
+      "fetchedAt": "2026-12-10T14:12:18.186Z",
+      "status": "ok",
       "filteredOut": 30,
       "federationUrl": "https://fecafootofficiel.com",
       "coach": {
@@ -1779,7 +1796,7 @@
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0NTaFhEYzM4eTFBRlV5bXBhWDBCRHJReTBFM1VDR2VjckFaSmJXa091X0JabnNLM1F3TF8ybnF5MnNMcTg0VTBTMUJFOV9zeTlSTEJPQlZWeDBneDRZeHFIeHZEWnhCRlRvMXdNa0FBR1hsdXVsTWtuZ25YTmJRdmMtTHE3M0pOTnFXSmw3Y05GS19QbV9TX0R3dk44OGM?oc=5",
             "sourceName": "Adomonline.com",
             "sourceUrl": "https://www.adomonline.com",
-            "publishedAt": "2026-12-02T23:49:15.000Z",
+            "publishedAt": "2026-12-02T23:39:33.000Z",
             "tier": "T2"
           },
           {
@@ -1791,11 +1808,8 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T01:48:22.699Z",
-        "stale": true,
-        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Valentine%20Nguele%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
-      },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22Cameroon%20women's%20national%20team%22%20OR%20%22Cameroon%20women's%20national%20football%20team%22%20OR%20%22Cameroon%20women's%20football%22%20OR%20%22Cameroon%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-10T14:12:20.909Z"
+      }
     },
     "DEN": {
       "items": [
@@ -1816,8 +1830,8 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T01:48:25.407Z",
-      "status": "stale",
+      "fetchedAt": "2026-12-10T14:12:23.476Z",
+      "status": "ok",
       "filteredOut": 18,
       "federationUrl": "https://dbu.dk",
       "coach": {
@@ -1839,9 +1853,8 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:21:34.722Z"
-      },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22Denmark%20women's%20national%20team%22%20OR%20%22Denmark%20women's%20national%20football%20team%22%20OR%20%22Denmark%20women's%20football%22%20OR%20%22Denmark%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-10T14:12:26.093Z"
+      }
     },
     "ECU": {
       "items": [
@@ -1876,13 +1889,13 @@
         "bio": "Eva Mariana Espejo Pinzón is a Mexican professional football manager who is the current manager of the Ecuador women's national football team.",
         "federationUrl": "https://ecuafutbol.org",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:21:38.968Z"
+        "fetchedAt": "2026-12-10T14:12:31.656Z"
       },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22Ecuador%20women's%20national%20team%22%20OR%20%22Ecuador%20women's%20national%20football%20team%22%20OR%20%22Ecuador%20women's%20football%22%20OR%20%22Ecuador%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Aecuafutbol.org%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
     },
     "GUM": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:21:41.491Z",
+      "fetchedAt": "2026-12-10T14:12:34.194Z",
       "status": "ok",
       "filteredOut": 27,
       "federationUrl": "https://guamfootball.com",
@@ -1896,23 +1909,14 @@
         "bio": null,
         "federationUrl": "https://guamfootball.com",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:21:44.047Z"
+        "fetchedAt": "2026-12-10T14:12:36.798Z"
       }
     },
     "HKG": {
-      "items": [
-        {
-          "title": "Myanmar women's national football team vs Hong Kong women's national football team live stream",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CY1VtUHJVaE1tSktIMzI4bmtuTmEtdmc5MGl6bF9kbzN6OTFiN1Y3Rm5wcTFGRU5CNWlFTlpVSGcyUDRVVjBWcDJUUGVEdW1X?oc=5",
-          "sourceName": "懂球帝",
-          "sourceUrl": "https://m.dongqiudi.com",
-          "publishedAt": "2026-12-04T10:30:00.000Z",
-          "tier": "T2"
-        }
-      ],
-      "fetchedAt": "2026-12-09T01:48:40.596Z",
-      "status": "stale",
-      "filteredOut": 129,
+      "items": [],
+      "fetchedAt": "2026-12-10T14:12:39.627Z",
+      "status": "ok",
+      "filteredOut": 125,
       "federationUrl": "https://hkfa.com",
       "coach": {
         "status": "ok",
@@ -1924,20 +1928,33 @@
         "bio": "José Ricardo Rambo is a Brazilian football coach. He works for football development in Hong Kong after retiring from professional football. He is the former player and manager of Rangers (HKG). He was also the head coach of Sun Hei and China League One club Guangdong Sunray Cave previously. He is currently the head coach of Hong Kong women's national football team.",
         "federationUrl": "https://hkfa.com",
         "articles": [],
-        "fetchedAt": "2026-12-09T01:48:43.057Z",
-        "stale": true,
-        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Jos%C3%A9%20Ricardo%20Rambo%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
-      },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22Hong%20Kong%20women's%20national%20team%22%20OR%20%22Hong%20Kong%20women's%20national%20football%20team%22%20OR%20%22Hong%20Kong%20women's%20football%22%20OR%20%22Hong%20Kong%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-10T14:12:42.236Z"
+      }
     },
     "ITA": {
       "items": [
+        {
+          "title": "EURO qualifying: women's Under-19s and Under-17s learn Round 2 opponents",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHBwYkZiODlGT2x6RU0tWEVKZWdlT1JsVG0ydEktTzZxUXd5QjNMQUo0UWZhQzJXXzdIVWlCREt6ZjVud1VJa001ZEVlRFJZRnFDbXRPYmtRWEUzQVhscXN1d3FfQkdjS2o4eEc5S1EydzkxYzctVDBlYkFCbFd6aVB1Q1lDNXlheUVBa0lQQTRzT0p6NzBlVVpUWTU1SnVkaXU2OE5qMWpmV0FQOUVqWGxiWVY5dWZrTXNLNzhoSQ?oc=5",
+          "sourceName": "FIGC",
+          "sourceUrl": "https://www.figc.it",
+          "publishedAt": "2026-12-09T10:00:00.000Z",
+          "tier": "T1"
+        },
         {
           "title": "Women’s U19s’ EURO bid continues: Bressan and Volpini seal 2-0 win over Israel and second place",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY1V5NGFyYmhKUi1ZOExHd1R1R1VRMmtQd2thSEdxRjhDMWpReXV1a2xlMGw2MFM3V25KSS1sODl4ZXJhbGR2YUlnY3cwZ3Z3U3NuSmtsWVg5VjZ1bzJIMml6amNlZ0RvSGpIai01OWpTUHpXR3NWSU91MWZma3h2N25VOXJ2S1BJVHFKTjRQR3Z5d1ptZ2VzQlFoY0cyYVhVRGdSWXM4UXJ1WkJrWXJQWTB1eF9MN3JLZFhuVXgzUnZhOHA5WWc5UV92RGhxSXUtU2diWkJqUk9ST3FU?oc=5",
           "sourceName": "FIGC",
           "sourceUrl": "https://www.figc.it",
           "publishedAt": "2026-12-03T07:00:00.000Z",
+          "tier": "T1"
+        },
+        {
+          "title": "Italy vs. Finland and the Women's Super Cup: Taranto becomes the capital of women's football. Soncin: \"Incredible enthusiasm\". Cappelletti: \"A unique event\"",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVVdDMTFYcm9KVllxUDZQTTZ2RGoxbjVJYUs0cUtORDRsU0kzLVVUOEpmN0dfNHhEN0VXbk1sNG9pMGYzSDhBaHVJNmNTVUJQd1BDRHJzTXNzQ3lKc0hjMFJWaUI0bTZJNk94TG5QSTQ5dFVySFlSQ0tobi1EN0ZiNDNwNEVYLTJuUHc2a19CdEJMcTRWRGFJXy1jeG9zdDZLNzllWDhkQTduODdjdUtjY3ZlNmFIUm81b1NHellJTEd2ZzdIdGFLVGJ3MUp3Q0dLdmdGWWptRjg4Vm5yaEJTZlFEUW1Scnc3VFFXYTA5VmZHSll6VEhTQ1JjVU5XeG1qeFJUSUw4UGpoNWlMTDJOM2tNQ0tqWXFHV2U0Qkx0RTFQdw?oc=5",
+          "sourceName": "FIGC",
+          "sourceUrl": "https://www.figc.it",
+          "publishedAt": "2026-11-23T08:00:00.000Z",
           "tier": "T1"
         },
         {
@@ -1979,27 +1996,11 @@
           "sourceUrl": "https://www.figc.it",
           "publishedAt": "2026-10-11T14:31:06.000Z",
           "tier": "T1"
-        },
-        {
-          "title": "Malagò: Italy women's 2-0 win over Finland seals 2027 World Cup place",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wOTZKUVYzbnBUajAybnQ5dm1uX1l4M1Q3cy00Q3gwbDJWbHJjQTdTQ1c1TC1xVzNDSllJTkNmai1DeG5XdG5kZVRzcGQ5czQ?oc=5",
-          "sourceName": "懂球帝",
-          "sourceUrl": "https://m.dongqiudi.com",
-          "publishedAt": "2026-12-08T14:07:00.000Z",
-          "tier": "T2"
-        },
-        {
-          "title": "Italy women's national football team – Finland women's national football team: live · stream · lineups",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11eWxiUE1qdGNZZldNODAwZGRub3FEc2o0RnhBLUtKYkI1N0xYTl9hTGFwNDR0MDV1VnVJNHcwbldGMy14UXUtaFlYVUtYLVl2?oc=5",
-          "sourceName": "懂球帝",
-          "sourceUrl": "https://m.dongqiudi.com",
-          "publishedAt": "2026-12-05T20:15:00.000Z",
-          "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T01:48:45.958Z",
-      "status": "stale",
-      "filteredOut": 113,
+      "fetchedAt": "2026-12-10T14:12:45.157Z",
+      "status": "ok",
+      "filteredOut": 111,
       "federationUrl": "https://figc.it",
       "coach": {
         "status": "ok",
@@ -2026,11 +2027,18 @@
             "sourceUrl": "https://m.dongqiudi.com",
             "publishedAt": "2026-12-07T09:48:00.000Z",
             "tier": "T2"
+          },
+          {
+            "title": "Italy vs. Finland and the Women's Super Cup: Taranto becomes the capital of women's football. Soncin: \"Incredible enthusiasm\". Cappelletti: \"A unique event\"",
+            "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVVdDMTFYcm9KVllxUDZQTTZ2RGoxbjVJYUs0cUtORDRsU0kzLVVUOEpmN0dfNHhEN0VXbk1sNG9pMGYzSDhBaHVJNmNTVUJQd1BDRHJzTXNzQ3lKc0hjMFJWaUI0bTZJNk94TG5QSTQ5dFVySFlSQ0tobi1EN0ZiNDNwNEVYLTJuUHc2a19CdEJMcTRWRGFJXy1jeG9zdDZLNzllWDhkQTduODdjdUtjY3ZlNmFIUm81b1NHellJTEd2ZzdIdGFLVGJ3MUp3Q0dLdmdGWWptRjg4Vm5yaEJTZlFEUW1Scnc3VFFXYTA5VmZHSll6VEhTQ1JjVU5XeG1qeFJUSUw4UGpoNWlMTDJOM2tNQ0tqWXFHV2U0Qkx0RTFQdw?oc=5",
+            "sourceName": "FIGC",
+            "sourceUrl": "https://www.figc.it",
+            "publishedAt": "2026-11-23T08:00:00.000Z",
+            "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-09T23:21:54.017Z"
-      },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Afigc.it%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-10T14:12:47.885Z"
+      }
     },
     "MAR": {
       "items": [
@@ -2067,9 +2075,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:21:56.801Z",
+      "fetchedAt": "2026-12-10T14:12:50.947Z",
       "status": "ok",
-      "filteredOut": 80,
+      "filteredOut": 79,
       "federationUrl": "https://frmf.ma",
       "coach": {
         "status": "ok",
@@ -2081,7 +2089,7 @@
         "bio": "Jorge Vilda Rodríguez is a Spanish football coach. He was previously the head coach of the Spain women's national football team from 2015 to 2023, winning the 2023 Women's World Cup. Vilda was also sporting director of the RFEF's women's national team system and tactical instructor at their National Coaching School.",
         "federationUrl": "https://frmf.ma",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:22:00.537Z"
+        "fetchedAt": "2026-12-10T14:12:54.380Z"
       }
     },
     "NOR": {
@@ -2103,9 +2111,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:22:03.382Z",
+      "fetchedAt": "2026-12-10T14:12:57.459Z",
       "status": "ok",
-      "filteredOut": 43,
+      "filteredOut": 42,
       "federationUrl": "https://fotball.no",
       "coach": {
         "status": "ok",
@@ -2134,14 +2142,6 @@
             "tier": "T2"
           },
           {
-            "title": "World Cup qualifying: Wales hoping to upset former boss Gemma Grainger's Norway",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44NWRFbkpndk1yWEstNWJheFVReFlYZWN0MEVRZHNSTGRGUTh6T21UV3FJWDlnTUNiWTFUdjBmNjhjcHhQbzlVVERHbHhLMXRiZ3Fhaks0eG9Jc3dPbFR5cFpoY29MZw?oc=5",
-            "sourceName": "BBC",
-            "sourceUrl": "https://www.bbc.com",
-            "publishedAt": "2026-11-30T08:00:00.000Z",
-            "tier": "T2"
-          },
-          {
             "title": "Gemma Grainger return peripheral - Wales boss Wilkinson",
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xQ1lOQXBRZ2FzS0xmelJoZXdmTXlxZU1hRmFuWFJEWmFEUGNQMUxrUXhzQ0t1YXc4NXYxZi1LQ2VXcGZuSGF2MU9MMnZVb3k0b2s1TkVrRHMwZl90VnZEZTZWMWU4Zw?oc=5",
             "sourceName": "BBC",
@@ -2150,12 +2150,12 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:22:06.354Z"
+        "fetchedAt": "2026-12-10T14:13:00.229Z"
       }
     },
     "PAR": {
       "items": [],
-      "fetchedAt": "2026-12-09T23:22:08.870Z",
+      "fetchedAt": "2026-12-10T14:13:02.689Z",
       "status": "ok",
       "filteredOut": 4,
       "federationUrl": "https://apf.org.py",
@@ -2169,7 +2169,7 @@
         "bio": null,
         "federationUrl": "https://apf.org.py",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:22:11.665Z"
+        "fetchedAt": "2026-12-10T14:13:06.141Z"
       }
     },
     "POL": {
@@ -2231,9 +2231,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-09T23:22:14.346Z",
+      "fetchedAt": "2026-12-10T14:13:08.810Z",
       "status": "ok",
-      "filteredOut": 112,
+      "filteredOut": 111,
       "federationUrl": "https://pzpn.pl",
       "coach": {
         "status": "ok",
@@ -2278,11 +2278,27 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-09T23:22:17.169Z"
+        "fetchedAt": "2026-12-10T14:13:11.595Z"
       }
     },
     "SIN": {
       "items": [
+        {
+          "title": "Lionesses fight back to hold Bangladesh in spirited performance",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMU1BelF5U1ZIcUNaNzh4TFpnM1Q5czNXYWtEbHFBMUMtdlRWY0w4dkFSenF5Z3RVcDNTRDdrSDVrTkdxeGxRVHlYel9WTnNFUTRWdzJMcEozZTBMS3lIY0VPem1qNUdpbXhhcHhXVlhrazVEdFY2aGRyZnFsMUdJQ0xjeGJ4ZVZqLWs0?oc=5",
+          "sourceName": "Football Association of Singapore (FAS)",
+          "sourceUrl": "https://fas.org.sg",
+          "publishedAt": "2026-12-10T07:30:48.000Z",
+          "tier": "T1"
+        },
+        {
+          "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Lbjg3TnJOQkVfM0dTUTR5cG9sU2NZTDlJTHlKdFhlOEJYdzY3VzVXZzVvSDdtUWtZYjRkbzRhcXRLMHJrUVNTVWo1U0ZrVnFoYTZvc3hYNA?oc=5",
+          "sourceName": "Football Association of Singapore (FAS)",
+          "sourceUrl": "https://fas.org.sg",
+          "publishedAt": "2026-12-09T22:45:13.000Z",
+          "tier": "T1"
+        },
         {
           "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YQUV3ZzlZUE5oXzNYMnpEMjZOZkQ1QTVrZ2dkSFdQR21BQ1JQN3Vrd3EzZGFna2Y4OGlfbkt6T0k1V1JwQ25SREpMOUZKam9tckNjeHVtdw?oc=5",
@@ -2293,18 +2309,10 @@
         },
         {
           "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OaVczZmt1T3Jnb19VM3ZuWng0emppaHdqWXBEY05KOU9YT25ERGtCQ3hyRVZtQm5lMG5WaFVia0xsZ2QzTHhqczhzQXU0RE1ZLWs3SzZn?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjaExFNmF1bXJaZDZhMFk3bjg5NjZRMjdrUmNTenZOd0N5ME9XbDFobXAwUHFjWDlaUjFON21ETHdQcHlCWjh4enNSVzM1YzdQeERKdHV3?oc=5",
           "sourceName": "Football Association of Singapore (FAS)",
           "sourceUrl": "https://fas.org.sg",
-          "publishedAt": "2026-12-07T23:29:29.000Z",
-          "tier": "T1"
-        },
-        {
-          "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYnB6U3V3ZkZ5aDJDWjFIUDkwOEo1cVlsdnp6UHBQNUNqaDNqSENRTVpYMTgtOHI5elVnamxHRjlybG1ZWG5peHJZd0VqQmRTU0ktYUNyaWprbkU?oc=5",
-          "sourceName": "Football Association of Singapore (FAS)",
-          "sourceUrl": "https://fas.org.sg",
-          "publishedAt": "2026-12-07T23:11:22.000Z",
+          "publishedAt": "2026-12-07T22:48:13.000Z",
           "tier": "T1"
         },
         {
@@ -2316,11 +2324,11 @@
           "tier": "T1"
         },
         {
-          "title": "Lionesses fight back to hold Bangladesh in spirited performance",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMU1BelF5U1ZIcUNaNzh4TFpnM1Q5czNXYWtEbHFBMUMtdlRWY0w4dkFSenF5Z3RVcDNTRDdrSDVrTkdxeGxRVHlYel9WTnNFUTRWdzJMcEozZTBMS3lIY0VPem1qNUdpbXhhcHhXVlhrazVEdFY2aGRyZnFsMUdJQ0xjeGJ4ZVZqLWs0?oc=5",
+          "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FUTlzUHY3ckdJY0kyT2M4NVhoSHJwb1JzNTNOYm1QWlNLeXZBeE1DM0FnVXd6QXQ4elVLaF9LS0tITGpXR2lLX3E5NkFsTk9zUENuc2F3?oc=5",
           "sourceName": "Football Association of Singapore (FAS)",
           "sourceUrl": "https://fas.org.sg",
-          "publishedAt": "2026-12-06T07:09:19.000Z",
+          "publishedAt": "2026-12-06T12:28:20.000Z",
           "tier": "T1"
         },
         {
@@ -2338,19 +2346,11 @@
           "sourceUrl": "https://fas.org.sg",
           "publishedAt": "2026-12-03T22:10:04.000Z",
           "tier": "T1"
-        },
-        {
-          "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yblVxQzI3bGpyaDZzVmkzNGR3djNRWXZTaW5TMUtmVzhvd3Zzc2hhNGhIOVVjQnBhOG1yeTcxWURjTERfZU1jZ2VFRV9RdlJnS2tlWDlxMA?oc=5",
-          "sourceName": "Football Association of Singapore (FAS)",
-          "sourceUrl": "https://fas.org.sg",
-          "publishedAt": "2026-12-03T13:44:49.000Z",
-          "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-09T23:22:19.924Z",
+      "fetchedAt": "2026-12-10T14:13:14.435Z",
       "status": "ok",
-      "filteredOut": 118,
+      "filteredOut": 115,
       "federationUrl": "https://fas.org.sg",
       "coach": {
         "status": "ok",
@@ -2362,7 +2362,7 @@
         "bio": "Mihoko Ishida  is a retired Japanese footballer who played for Arsenal. Since retiring from professional football Ishida has become a professional singer. In 2022 Isidia was hired as the assistant coach of Yokohama FC Seagulls, and was made head coach the next season.",
         "federationUrl": "https://fas.org.sg",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:22:22.554Z"
+        "fetchedAt": "2026-12-10T14:13:17.063Z"
       }
     },
     "ZAM": {
@@ -2377,7 +2377,7 @@
         }
       ],
       "fetchedAt": "2026-12-09T23:22:25.380Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 43,
       "federationUrl": "https://fazfootball.com",
       "coach": {
@@ -2390,8 +2390,11 @@
         "bio": "Nora Häuptle is a Swiss football manager and former player who is in charge of the Zambia women's national team since 4 January 2025.",
         "federationUrl": "https://fazfootball.com",
         "articles": [],
-        "fetchedAt": "2026-12-09T23:22:28.235Z"
-      }
+        "fetchedAt": "2026-12-09T23:22:28.235Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Nora%20H%C3%A4uptle%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Afazfootball.com%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
     }
   }
 }

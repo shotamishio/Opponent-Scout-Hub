@@ -1,16 +1,16 @@
 {
   "category": "u20",
-  "generatedAt": "2026-12-22T21:28:25.582Z",
-  "successCount": 41,
+  "generatedAt": "2026-12-23T05:51:08.252Z",
+  "successCount": 42,
   "totalCount": 42,
-  "itemCount": 74,
+  "itemCount": 73,
   "officialCount": 37,
   "emptyCount": 24,
   "coachCount": 36,
   "countries": {
     "AUS": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:24:56.720Z",
+      "fetchedAt": "2026-12-23T05:47:40.586Z",
       "status": "ok",
       "filteredOut": 102,
       "federationUrl": "https://footballaustralia.com.au",
@@ -24,14 +24,14 @@
         "bio": "Alexander Epakis is an Australian soccer manager who currently is currently the head coach of the Australia under-20 women's national team.",
         "federationUrl": "https://footballaustralia.com.au",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:24:59.371Z"
+        "fetchedAt": "2026-12-23T05:47:43.064Z"
       }
     },
     "BAN": {
       "items": [],
-      "fetchedAt": "2026-12-22T15:47:24.586Z",
-      "status": "stale",
-      "filteredOut": 73,
+      "fetchedAt": "2026-12-23T05:47:45.720Z",
+      "status": "ok",
+      "filteredOut": 75,
       "federationUrl": "https://bff.com.bd",
       "coach": {
         "status": "ok",
@@ -56,7 +56,7 @@
             "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1F2SU1zM25HbjMxbGN1VExVNmRod0F6Sy1hVFluYmhVZHNwSFcySlV5YmpCVTVBUnVUM0M0VHNlUUk2el91ZlF6QjE0d0VJLUNlYVNWRVJDTTdYQUYzVVA0SHVLMjZjalV0NWFFelJKN0hLajluRDdRYm01LVFkQnpyZk1RMF9naXRmbG9TbnpKaER3eHZF?oc=5",
             "sourceName": "The Financial Express",
             "sourceUrl": "https://thefinancialexpress.com.bd",
-            "publishedAt": "2026-12-13T10:37:34.000Z",
+            "publishedAt": "2026-12-13T08:00:00.000Z",
             "tier": "T2"
           },
           {
@@ -76,9 +76,8 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:25:04.905Z"
-      },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Abff.com.bd%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)%20(%22U-20%22%20OR%20%22U20%22%20OR%20%22Under-20%22%20OR%20%22sub-20%22%20OR%20%22U-19%22%20OR%20%22U19%22%20OR%20%22Under-19%22%20OR%20%22sub-19%22)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-23T05:47:48.281Z"
+      }
     },
     "BRA": {
       "items": [
@@ -115,7 +114,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:07.474Z",
+      "fetchedAt": "2026-12-23T05:47:50.957Z",
       "status": "ok",
       "filteredOut": 34,
       "federationUrl": "https://cbf.com.br",
@@ -170,7 +169,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:25:09.999Z"
+        "fetchedAt": "2026-12-23T05:47:53.445Z"
       }
     },
     "CAN": {
@@ -216,6 +215,14 @@
           "tier": "T1"
         },
         {
+          "title": "France vs. Women's U-20 - FIFA U-20 Women's World Cup Poland 2026",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5QnFVYjBUVEt0V3diRXBST2xfZk16ZlJhUGt2SHJxZldHWW9KWkNma2FuZERvUlhYdi0tbllZbUZlRkpCWHZKRHIxNzY?oc=5",
+          "sourceName": "Canada Soccer",
+          "sourceUrl": "https://canadasoccer.com",
+          "publishedAt": "2026-09-17T07:00:00.000Z",
+          "tier": "T1"
+        },
+        {
           "title": "CANW20 Roster Unveiled for FIFA U-20 Women’s World Cup Poland 2026™",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEcyRkJwTnRXbUw2RDA0WDVGOVQ4NjFWZ3NqZHN5QlhZLW1jMVoyLUFXNWJfdVBLWDJWRmtRSHlJLUlrVXFlUFZzUHFQRW1aczFyNy1TOThZOUZMeC1jNFNmUDRGcUNKZ3pHcy1JeEwyRV9qOF9lZGlaQXpJOVBKR2g1R3VoSnV5d2RFTTZFZlQ2OGZ6eXVXMHZrQkpzc0tDNHpvckhUN0JlZjY0dDNrUWN3?oc=5",
           "sourceName": "Canada Soccer Pressroom",
@@ -230,19 +237,11 @@
           "sourceUrl": "https://canadasoccer.com",
           "publishedAt": "2026-08-02T16:53:58.000Z",
           "tier": "T1"
-        },
-        {
-          "title": "Women's U-20 vs. Brazil - FIFA U-20 Women's World Cup Poland 2026",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DNDVGUE8xR0J3WldONzM0S2JlQ295NzZxcEpLcnZTLTBpU1B0azBoalpyODA0dUJUMHFXekkwYlBQcmN0dkZOaVhSZnI?oc=5",
-          "sourceName": "Canada Soccer",
-          "sourceUrl": "https://canadasoccer.com",
-          "publishedAt": "2026-07-25T04:13:21.000Z",
-          "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:12.860Z",
+      "fetchedAt": "2026-12-23T05:47:56.285Z",
       "status": "ok",
-      "filteredOut": 92,
+      "filteredOut": 89,
       "federationUrl": "https://canadasoccer.com",
       "coach": {
         "status": "ok",
@@ -254,7 +253,7 @@
         "bio": null,
         "federationUrl": "https://canadasoccer.com",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:25:16.441Z"
+        "fetchedAt": "2026-12-23T05:47:59.131Z"
       }
     },
     "CHN": {
@@ -284,7 +283,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:19.045Z",
+      "fetchedAt": "2026-12-23T05:48:01.769Z",
       "status": "ok",
       "filteredOut": 17,
       "federationUrl": "https://thecfa.cn",
@@ -323,7 +322,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:25:21.663Z"
+        "fetchedAt": "2026-12-23T05:48:04.394Z"
       }
     },
     "COL": {
@@ -353,7 +352,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:24.167Z",
+      "fetchedAt": "2026-12-23T05:48:07.010Z",
       "status": "ok",
       "filteredOut": 7,
       "federationUrl": "https://fcf.com.co",
@@ -367,7 +366,7 @@
         "bio": null,
         "federationUrl": "https://fcf.com.co",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:25:26.720Z"
+        "fetchedAt": "2026-12-23T05:48:09.443Z"
       }
     },
     "ENG": {
@@ -397,16 +396,16 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:29.483Z",
+      "fetchedAt": "2026-12-23T05:48:12.282Z",
       "status": "ok",
-      "filteredOut": 106,
+      "filteredOut": 105,
       "federationUrl": "https://thefa.com",
       "coach": {
         "status": "no_coach_listed",
         "teamArticle": "England women's national under-20 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/England_women's_national_under-20_football_team",
         "federationUrl": "https://thefa.com",
-        "fetchedAt": "2026-12-22T21:25:30.895Z"
+        "fetchedAt": "2026-12-23T05:48:13.445Z"
       }
     },
     "ESP": {
@@ -425,14 +424,6 @@
           "sourceName": "Yahoo Sports",
           "sourceUrl": "https://sports.yahoo.com",
           "publishedAt": "2026-09-30T07:00:00.000Z",
-          "tier": "T2"
-        },
-        {
-          "title": "Spain U20 won the women's football world title after defeating North Korea in a penalty shootout",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQkIyWGh0aUhkcWl4UmdiVm9NNVp5cEJmZ2tPdkRIVWttblhNaV9YMExIOUxaZ0xBV1B6V2VZYjJoMWhKemtJNzRqbGJNWF9JeVY5TnNmLVZzUFloYmJJTGs5bHRZQ3pBNTRPYUZGMW4xMFYwTXhr?oc=5",
-          "sourceName": "Informat.ro",
-          "sourceUrl": "https://informat.ro",
-          "publishedAt": "2026-09-28T07:00:00.000Z",
           "tier": "T2"
         },
         {
@@ -460,9 +451,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:33.486Z",
+      "fetchedAt": "2026-12-23T05:48:16.108Z",
       "status": "ok",
-      "filteredOut": 50,
+      "filteredOut": 51,
       "federationUrl": "https://rfef.es",
       "coach": {
         "status": "ok",
@@ -491,12 +482,12 @@
             "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-22T21:25:36.023Z"
+        "fetchedAt": "2026-12-23T05:48:18.551Z"
       }
     },
     "FRA": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:25:38.709Z",
+      "fetchedAt": "2026-12-23T05:48:21.280Z",
       "status": "ok",
       "filteredOut": 103,
       "federationUrl": "https://fff.fr",
@@ -510,12 +501,12 @@
         "bio": "Sandrine Carole Ringler is a French former footballer who played as a defender for FC Vendenheim of the Division 1 Féminine.",
         "federationUrl": "https://fff.fr",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:25:41.263Z"
+        "fetchedAt": "2026-12-23T05:48:23.748Z"
       }
     },
     "GER": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:25:44.041Z",
+      "fetchedAt": "2026-12-23T05:48:26.649Z",
       "status": "ok",
       "filteredOut": 100,
       "federationUrl": "https://dfb.de",
@@ -529,7 +520,7 @@
         "bio": null,
         "federationUrl": "https://dfb.de",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:25:46.574Z"
+        "fetchedAt": "2026-12-23T05:48:29.104Z"
       }
     },
     "IND": {
@@ -575,7 +566,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:49.491Z",
+      "fetchedAt": "2026-12-23T05:48:32.017Z",
       "status": "ok",
       "filteredOut": 178,
       "federationUrl": "https://the-aiff.com",
@@ -614,12 +605,12 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:25:52.086Z"
+        "fetchedAt": "2026-12-23T05:48:34.501Z"
       }
     },
     "IRN": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:25:54.620Z",
+      "fetchedAt": "2026-12-23T05:48:37.145Z",
       "status": "ok",
       "filteredOut": 7,
       "federationUrl": "https://ffiri.ir",
@@ -633,7 +624,7 @@
         "bio": "Marta Mika is a Polish football manager and former professional player who played as a defender. She was most recently the assistant coach of the Poland national team.",
         "federationUrl": "https://ffiri.ir",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:25:57.171Z"
+        "fetchedAt": "2026-12-23T05:48:39.599Z"
       }
     },
     "JOR": {
@@ -655,7 +646,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:25:59.725Z",
+      "fetchedAt": "2026-12-23T05:48:42.238Z",
       "status": "ok",
       "filteredOut": 3,
       "federationUrl": "https://jfa.jo",
@@ -669,7 +660,7 @@
         "bio": null,
         "federationUrl": "https://jfa.jo",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:02.217Z"
+        "fetchedAt": "2026-12-23T05:48:44.664Z"
       }
     },
     "KOR": {
@@ -707,7 +698,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:26:04.787Z",
+      "fetchedAt": "2026-12-23T05:48:47.254Z",
       "status": "ok",
       "filteredOut": 5,
       "federationUrl": "https://kfa.or.kr",
@@ -721,12 +712,12 @@
         "bio": null,
         "federationUrl": "https://kfa.or.kr",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:07.270Z"
+        "fetchedAt": "2026-12-23T05:48:49.716Z"
       }
     },
     "MAS": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:09.801Z",
+      "fetchedAt": "2026-12-23T05:48:52.297Z",
       "status": "ok",
       "filteredOut": 12,
       "federationUrl": "https://fam.org.my",
@@ -740,7 +731,7 @@
         "bio": null,
         "federationUrl": "https://fam.org.my",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:12.292Z"
+        "fetchedAt": "2026-12-23T05:48:54.783Z"
       }
     },
     "MEX": {
@@ -770,7 +761,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:26:14.816Z",
+      "fetchedAt": "2026-12-23T05:48:57.416Z",
       "status": "ok",
       "filteredOut": 6,
       "federationUrl": "https://fmf.mx",
@@ -784,12 +775,12 @@
         "bio": null,
         "federationUrl": "https://fmf.mx",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:17.548Z"
+        "fetchedAt": "2026-12-23T05:49:00.048Z"
       }
     },
     "MYA": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:20.024Z",
+      "fetchedAt": "2026-12-23T05:49:02.623Z",
       "status": "ok",
       "filteredOut": 7,
       "federationUrl": "https://myanmarfootball.org",
@@ -798,12 +789,12 @@
         "teamArticle": "Myanmar women's national under-20 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Myanmar_women's_national_under-20_football_team",
         "federationUrl": "https://myanmarfootball.org",
-        "fetchedAt": "2026-12-22T21:26:21.289Z"
+        "fetchedAt": "2026-12-23T05:49:03.816Z"
       }
     },
     "NED": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:23.869Z",
+      "fetchedAt": "2026-12-23T05:49:06.402Z",
       "status": "ok",
       "filteredOut": 4,
       "federationUrl": "https://knvb.nl",
@@ -817,7 +808,7 @@
         "bio": null,
         "federationUrl": "https://knvb.nl",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:26.338Z"
+        "fetchedAt": "2026-12-23T05:49:08.776Z"
       }
     },
     "NGA": {
@@ -887,9 +878,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-22T21:26:29.268Z",
+      "fetchedAt": "2026-12-23T05:49:11.698Z",
       "status": "ok",
-      "filteredOut": 91,
+      "filteredOut": 92,
       "federationUrl": "https://thenff.com",
       "coach": {
         "status": "ok",
@@ -918,7 +909,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:26:31.865Z"
+        "fetchedAt": "2026-12-23T05:49:14.161Z"
       }
     },
     "NZL": {
@@ -948,7 +939,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:26:34.546Z",
+      "fetchedAt": "2026-12-23T05:49:16.950Z",
       "status": "ok",
       "filteredOut": 105,
       "federationUrl": "https://nzfootball.co.nz",
@@ -962,12 +953,12 @@
         "bio": null,
         "federationUrl": "https://nzfootball.co.nz",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:37.100Z"
+        "fetchedAt": "2026-12-23T05:49:19.396Z"
       }
     },
     "PHI": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:39.823Z",
+      "fetchedAt": "2026-12-23T05:49:22.231Z",
       "status": "ok",
       "filteredOut": 100,
       "federationUrl": "https://pff.org.ph",
@@ -1022,7 +1013,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:26:42.394Z"
+        "fetchedAt": "2026-12-23T05:49:24.873Z"
       }
     },
     "PRK": {
@@ -1044,7 +1035,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:26:43.750Z",
+      "fetchedAt": "2026-12-23T05:49:26.275Z",
       "status": "ok",
       "filteredOut": 8,
       "federationUrl": null,
@@ -1058,12 +1049,12 @@
         "bio": null,
         "federationUrl": null,
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:46.242Z"
+        "fetchedAt": "2026-12-23T05:49:28.702Z"
       }
     },
     "SWE": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:48.764Z",
+      "fetchedAt": "2026-12-23T05:49:31.282Z",
       "status": "ok",
       "filteredOut": 1,
       "federationUrl": "https://svenskfotboll.se",
@@ -1077,12 +1068,12 @@
         "bio": "Caroline Sjöblom is the technical director at Chelsea FC women. She was a Finnish women's football manager and former player. As a player, she won the 2009 Naisten Liiga with Åland United. and participated in the 2010–11 UEFA Women's Champions League.",
         "federationUrl": "https://svenskfotboll.se",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:51.393Z"
+        "fetchedAt": "2026-12-23T05:49:33.752Z"
       }
     },
     "THA": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:53.878Z",
+      "fetchedAt": "2026-12-23T05:49:36.327Z",
       "status": "ok",
       "filteredOut": 1,
       "federationUrl": "https://fat.or.th",
@@ -1096,12 +1087,12 @@
         "bio": "Nuengrutai Srathongvian, also known as \"Coach Nueng\", is a Thai football manager and former footballer and field hockey player who is currently the manager of the Thailand women's national under-20 football team.",
         "federationUrl": "https://fat.or.th",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:26:56.426Z"
+        "fetchedAt": "2026-12-23T05:49:38.895Z"
       }
     },
     "TPE": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:26:58.950Z",
+      "fetchedAt": "2026-12-23T05:49:41.533Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://ctfa.com.tw",
@@ -1110,7 +1101,7 @@
         "teamArticle": "Chinese Taipei women's national under-20 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Chinese_Taipei_women's_national_under-20_football_team",
         "federationUrl": "https://ctfa.com.tw",
-        "fetchedAt": "2026-12-22T21:27:00.264Z"
+        "fetchedAt": "2026-12-23T05:49:42.712Z"
       }
     },
     "USA": {
@@ -1142,7 +1133,7 @@
         {
           "title": "U.S. Under-20 Women's National Team Draws Japan 2-2 at 2026 FIFA U-20 Women's World Cup as Ainsley McCammon and Alex Buck Score",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVdDeGhkN21TNTNQLTQ4LUNFYmZrUzE2N0ZKSEdUaEZINUEtNU1Vc2VITkltNjc0dDBiWFpaamZvUzlONl9Wb2hCZHA1TVVwVVdOVkdNWmhBS0VSTWVJMll1emV4bUZzX1pOTnh5bUxTeG81LWxXejJTOS0wdUdzZ2R3dDRrcjBRcmJZUjN0N3BHZWJTRkZ2QzhhY0pOZE9yeDJsckhPdEJCNC11RzNmUXNMenFuX3Iyc3RFZHIzeWtWdWVCMEE?oc=5",
-          "sourceName": "US Soccer",
+          "sourceName": "U.S. Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-09-12T07:00:00.000Z",
           "tier": "T1"
@@ -1150,7 +1141,7 @@
         {
           "title": "U.S. Under-20 Women's National Team Rout New Zealand 9-0 at 2026 FIFA U-20 Women's World Cup to Qualify for the Round of 16",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaHptTmdtdUZBZGtvd3pzUlhRTm82eDc2eEZCaGRmT0gxZkllLW56Y2ZQMVBJcVNfczBDVW42Y0JJeWJCVm1ld2gwLXFUcjBLZEdqcE02NTc4RUQ4QnF2Y1k5UHBiLS1zY2I1aDFhNXk5c3R6SENDREd6ZHFocU9yUlNuWU9YNkJzbnF2bDFzWW1xZWtaY2Rpc09DLVE3bTdzTUQ1bWl1em91eVMxOU5jbzdsTUp5ZnJnV0NyNA?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-09-12T07:00:00.000Z",
           "tier": "T1"
@@ -1158,7 +1149,7 @@
         {
           "title": "U.S. Under-20 Women's National Team Opens 2026 FIFA U-20 Women's World Cup with 2-1 Loss to Italy in Lodz, Poland",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMWZWeEVWbUFoaHVONC1GRmJ6M0Y1RHVRaDB1M0Z5UWd6ZmFBQVdkUFNhUEJ0R2Z1bXBscURJR3daVGY4My12SE1HUWJoREc2R1JLempfRHowSlgzRzhpa2lLV1M0ZUdqNUxMeEZ6MlpIT21LMExqSzZvOFE5a2NmSGhWeGlWalctZFJmUlNEdmZVa2p3ckFYNWdPTmZwd1B3OUNyUHJ4Ym1Qc2Vlb2FGczJ5VnpIQmNGOElCNUwzMHlBMlNpUk5DRDdPNA?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-09-06T07:00:00.000Z",
           "tier": "T1"
@@ -1174,15 +1165,15 @@
         {
           "title": "How to Watch: U.S. U-20 WNT in 2026 FIFA U-20 Women’s World Cup",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejg2M3ZRd2dJNkx3VUhUbG1aMGJFSWc1ZTlxVWVrMzh6TE1sa3NGNnlYeVo2NGZsS3hzeVFLbVlXX1ladms2Y3M0NFBlbXQ1RzBmQ01KTmlKNDBvQTNRZHhKSGNwVE9QdU8yTVpjei1JQXBkVXlNYmQxcHhIVzlhZjhNSm5nc2FpVVNJMDVZWW4xcTQxbDk5SWpCNA?oc=5",
-          "sourceName": "US Soccer",
+          "sourceName": "U.S. Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-09-04T07:00:00.000Z",
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-22T21:27:03.092Z",
+      "fetchedAt": "2026-12-23T05:49:45.590Z",
       "status": "ok",
-      "filteredOut": 90,
+      "filteredOut": 89,
       "federationUrl": "https://ussoccer.com",
       "coach": {
         "status": "ok",
@@ -1235,7 +1226,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:27:05.970Z"
+        "fetchedAt": "2026-12-23T05:49:48.215Z"
       }
     },
     "UZB": {
@@ -1257,7 +1248,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:27:08.439Z",
+      "fetchedAt": "2026-12-23T05:49:50.751Z",
       "status": "ok",
       "filteredOut": 3,
       "federationUrl": "https://uzfa.uz",
@@ -1266,12 +1257,12 @@
         "teamArticle": "Uzbekistan women's national under-20 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Uzbekistan_women's_national_under-20_football_team",
         "federationUrl": "https://uzfa.uz",
-        "fetchedAt": "2026-12-22T21:27:09.703Z"
+        "fetchedAt": "2026-12-23T05:49:51.940Z"
       }
     },
     "VIE": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:12.468Z",
+      "fetchedAt": "2026-12-23T05:49:54.675Z",
       "status": "ok",
       "filteredOut": 102,
       "federationUrl": "https://vff.org.vn",
@@ -1285,14 +1276,14 @@
         "bio": null,
         "federationUrl": "https://vff.org.vn",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:15.222Z"
+        "fetchedAt": "2026-12-23T05:49:57.585Z"
       }
     },
     "ARG": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:17.753Z",
+      "fetchedAt": "2026-12-23T05:50:00.240Z",
       "status": "ok",
-      "filteredOut": 19,
+      "filteredOut": 23,
       "federationUrl": "https://afa.com.ar",
       "coach": {
         "status": "ok",
@@ -1304,14 +1295,14 @@
         "bio": null,
         "federationUrl": "https://afa.com.ar",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:20.324Z"
+        "fetchedAt": "2026-12-23T05:50:02.644Z"
       }
     },
     "AUT": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:22.860Z",
+      "fetchedAt": "2026-12-23T05:50:05.202Z",
       "status": "ok",
-      "filteredOut": 12,
+      "filteredOut": 11,
       "federationUrl": "https://oefb.at",
       "coach": {
         "status": "ok",
@@ -1323,7 +1314,7 @@
         "bio": null,
         "federationUrl": "https://oefb.at",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:25.332Z"
+        "fetchedAt": "2026-12-23T05:50:07.675Z"
       }
     },
     "CMR": {
@@ -1337,7 +1328,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:27:27.813Z",
+      "fetchedAt": "2026-12-23T05:50:10.236Z",
       "status": "ok",
       "filteredOut": 9,
       "federationUrl": "https://fecafootofficiel.com",
@@ -1346,12 +1337,12 @@
         "teamArticle": "Cameroon women's national under-20 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Cameroon_women's_national_under-20_football_team",
         "federationUrl": "https://fecafootofficiel.com",
-        "fetchedAt": "2026-12-22T21:27:29.110Z"
+        "fetchedAt": "2026-12-23T05:50:11.417Z"
       }
     },
     "DEN": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:31.630Z",
+      "fetchedAt": "2026-12-23T05:50:14.002Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://dbu.dk",
@@ -1390,7 +1381,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:27:34.195Z"
+        "fetchedAt": "2026-12-23T05:50:16.445Z"
       }
     },
     "ECU": {
@@ -1404,7 +1395,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-22T21:27:36.728Z",
+      "fetchedAt": "2026-12-23T05:50:19.003Z",
       "status": "ok",
       "filteredOut": 0,
       "federationUrl": "https://ecuafutbol.org",
@@ -1418,12 +1409,12 @@
         "bio": null,
         "federationUrl": "https://ecuafutbol.org",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:39.220Z"
+        "fetchedAt": "2026-12-23T05:50:21.452Z"
       }
     },
     "GUM": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:41.862Z",
+      "fetchedAt": "2026-12-23T05:50:24.156Z",
       "status": "ok",
       "filteredOut": 9,
       "federationUrl": "https://guamfootball.com",
@@ -1437,12 +1428,12 @@
         "bio": null,
         "federationUrl": "https://guamfootball.com",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:44.412Z"
+        "fetchedAt": "2026-12-23T05:50:26.635Z"
       }
     },
     "HKG": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:46.981Z",
+      "fetchedAt": "2026-12-23T05:50:29.295Z",
       "status": "ok",
       "filteredOut": 13,
       "federationUrl": "https://hkfa.com",
@@ -1456,7 +1447,7 @@
         "bio": "José Ricardo Rambo is a Brazilian football coach. He works for football development in Hong Kong after retiring from professional football. He is the former player and manager of Rangers (HKG). He was also the head coach of Sun Hei and China League One club Guangdong Sunray Cave previously. He is currently the head coach of Hong Kong women's national football team.",
         "federationUrl": "https://hkfa.com",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:49.497Z"
+        "fetchedAt": "2026-12-23T05:50:31.774Z"
       }
     },
     "ITA": {
@@ -1526,9 +1517,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-22T21:27:52.220Z",
+      "fetchedAt": "2026-12-23T05:50:34.515Z",
       "status": "ok",
-      "filteredOut": 76,
+      "filteredOut": 77,
       "federationUrl": "https://figc.it",
       "coach": {
         "status": "ok",
@@ -1540,12 +1531,12 @@
         "bio": null,
         "federationUrl": "https://figc.it",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:27:54.667Z"
+        "fetchedAt": "2026-12-23T05:50:36.920Z"
       }
     },
     "MAR": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:27:57.210Z",
+      "fetchedAt": "2026-12-23T05:50:39.533Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://frmf.ma",
@@ -1600,12 +1591,12 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:28:00.549Z"
+        "fetchedAt": "2026-12-23T05:50:42.425Z"
       }
     },
     "NOR": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:28:03.031Z",
+      "fetchedAt": "2026-12-23T05:50:45.004Z",
       "status": "ok",
       "filteredOut": 0,
       "federationUrl": "https://fotball.no",
@@ -1619,12 +1610,12 @@
         "bio": "Lena Tyriberget is a Norwegian football coach and teacher. Since 5 August 2022, she has been the head coach of Norway women's national Under-19 team. From 2021 until July 2022, she was one of two assistant coaches for the Norway women's national football team. Previously, she has also worked as head of youth development, member of board, assistant coach, manager, taken care of the field, and with analysis.",
         "federationUrl": "https://fotball.no",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:28:05.562Z"
+        "fetchedAt": "2026-12-23T05:50:48.162Z"
       }
     },
     "PAR": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:28:08.023Z",
+      "fetchedAt": "2026-12-23T05:50:50.709Z",
       "status": "ok",
       "filteredOut": 3,
       "federationUrl": "https://apf.org.py",
@@ -1633,12 +1624,12 @@
         "teamArticle": "Paraguay women's national under-20 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Paraguay_women's_national_under-20_football_team",
         "federationUrl": "https://apf.org.py",
-        "fetchedAt": "2026-12-22T21:28:09.281Z"
+        "fetchedAt": "2026-12-23T05:50:51.874Z"
       }
     },
     "POL": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:28:11.980Z",
+      "fetchedAt": "2026-12-23T05:50:54.634Z",
       "status": "ok",
       "filteredOut": 100,
       "federationUrl": "https://pzpn.pl",
@@ -1652,12 +1643,12 @@
         "bio": null,
         "federationUrl": "https://pzpn.pl",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:28:14.373Z"
+        "fetchedAt": "2026-12-23T05:50:56.943Z"
       }
     },
     "SIN": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:28:17.122Z",
+      "fetchedAt": "2026-12-23T05:50:59.742Z",
       "status": "ok",
       "filteredOut": 102,
       "federationUrl": "https://fas.org.sg",
@@ -1671,12 +1662,12 @@
         "bio": null,
         "federationUrl": "https://fas.org.sg",
         "articles": [],
-        "fetchedAt": "2026-12-22T21:28:19.628Z"
+        "fetchedAt": "2026-12-23T05:51:02.150Z"
       }
     },
     "ZAM": {
       "items": [],
-      "fetchedAt": "2026-12-22T21:28:22.142Z",
+      "fetchedAt": "2026-12-23T05:51:04.736Z",
       "status": "ok",
       "filteredOut": 9,
       "federationUrl": "https://fazfootball.com",
@@ -1707,7 +1698,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-22T21:28:24.582Z"
+        "fetchedAt": "2026-12-23T05:51:07.252Z"
       }
     }
   }

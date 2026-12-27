@@ -1,10 +1,10 @@
 {
   "category": "nadeshiko",
-  "generatedAt": "2026-12-27T15:18:29.732Z",
-  "successCount": 41,
+  "generatedAt": "2026-12-27T20:34:10.056Z",
+  "successCount": 39,
   "totalCount": 42,
-  "itemCount": 138,
-  "officialCount": 71,
+  "itemCount": 139,
+  "officialCount": 73,
   "emptyCount": 10,
   "coachCount": 40,
   "countries": {
@@ -59,7 +59,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:14:45.178Z",
+      "fetchedAt": "2026-12-27T20:30:29.823Z",
       "status": "ok",
       "filteredOut": 131,
       "federationUrl": "https://footballaustralia.com.au",
@@ -106,7 +106,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:14:48.111Z"
+        "fetchedAt": "2026-12-27T20:30:32.801Z"
       }
     },
     "BAN": {
@@ -176,9 +176,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:14:50.936Z",
+      "fetchedAt": "2026-12-27T20:30:35.625Z",
       "status": "ok",
-      "filteredOut": 153,
+      "filteredOut": 152,
       "federationUrl": "https://bff.com.bd",
       "coach": {
         "status": "ok",
@@ -190,7 +190,7 @@
         "bio": null,
         "federationUrl": "https://bff.com.bd",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:14:53.497Z"
+        "fetchedAt": "2026-12-27T20:30:38.026Z"
       }
     },
     "BRA": {
@@ -252,7 +252,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:14:56.133Z",
+      "fetchedAt": "2026-12-27T20:30:40.929Z",
       "status": "ok",
       "filteredOut": 67,
       "federationUrl": "https://cbf.com.br",
@@ -307,7 +307,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:14:58.777Z"
+        "fetchedAt": "2026-12-27T20:30:43.514Z"
       }
     },
     "CAN": {
@@ -377,7 +377,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:15:01.880Z",
+      "fetchedAt": "2026-12-27T20:30:46.782Z",
       "status": "ok",
       "filteredOut": 180,
       "federationUrl": "https://canadasoccer.com",
@@ -386,7 +386,7 @@
         "teamArticle": "Canada national football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Canada_national_football_team",
         "federationUrl": "https://canadasoccer.com",
-        "fetchedAt": "2026-12-27T15:15:03.150Z"
+        "fetchedAt": "2026-12-27T20:30:47.951Z"
       }
     },
     "CHN": {
@@ -400,9 +400,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:15:05.677Z",
+      "fetchedAt": "2026-12-27T20:30:50.552Z",
       "status": "ok",
-      "filteredOut": 46,
+      "filteredOut": 47,
       "federationUrl": "https://thecfa.cn",
       "coach": {
         "status": "ok",
@@ -423,7 +423,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:15:08.416Z"
+        "fetchedAt": "2026-12-27T20:30:53.400Z"
       }
     },
     "COL": {
@@ -437,9 +437,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:15:10.990Z",
+      "fetchedAt": "2026-12-27T20:30:56.069Z",
       "status": "ok",
-      "filteredOut": 31,
+      "filteredOut": 32,
       "federationUrl": "https://fcf.com.co",
       "coach": {
         "status": "ok",
@@ -451,7 +451,7 @@
         "bio": "Ángelo Adolfo Marsiglia Olivares is a Colombian football manager who is currently the head coach of the Colombia women's national team.",
         "federationUrl": "https://fcf.com.co",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:15:13.598Z"
+        "fetchedAt": "2026-12-27T20:30:58.673Z"
       }
     },
     "ENG": {
@@ -522,7 +522,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T15:15:17.983Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 189,
       "federationUrl": "https://thefa.com",
       "coach": {
@@ -576,8 +576,11 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:15:20.895Z"
-      }
+        "fetchedAt": "2026-12-27T15:15:20.895Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Sarina%20Wiegman%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=(%22England%20women's%20national%20team%22%20OR%20%22England%20women's%20national%20football%20team%22%20OR%20%22England%20women's%20football%22%20OR%20%22England%20women's%20soccer%22)%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
     },
     "ESP": {
       "items": [
@@ -615,7 +618,7 @@
         }
       ],
       "fetchedAt": "2026-12-27T15:15:24.522Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 185,
       "federationUrl": "https://rfef.es",
       "coach": {
@@ -669,13 +672,14 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:15:27.260Z"
-      }
+        "fetchedAt": "2026-12-27T20:31:09.519Z"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Arfef.es%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
     },
     "FRA": {
       "items": [],
       "fetchedAt": "2026-12-27T15:15:30.263Z",
-      "status": "ok",
+      "status": "stale",
       "filteredOut": 139,
       "federationUrl": "https://fff.fr",
       "coach": {
@@ -688,8 +692,9 @@
         "bio": "Laurent Pierre Bonadei is a French football coach and former player who is currently the head coach of the France women's national team.",
         "federationUrl": "https://fff.fr",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:15:33.077Z"
-      }
+        "fetchedAt": "2026-12-27T20:31:15.160Z"
+      },
+      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Afff.fr%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
     },
     "GER": {
       "items": [
@@ -758,7 +763,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-27T15:15:35.852Z",
+      "fetchedAt": "2026-12-27T20:31:18.224Z",
       "status": "ok",
       "filteredOut": 128,
       "federationUrl": "https://dfb.de",
@@ -772,14 +777,6 @@
         "bio": "Christian Richard Wück is a German football coach and former professional footballer who played as an attacking midfielder or as a winger. He works as head coach of the Germany women's national team.",
         "federationUrl": "https://dfb.de",
         "articles": [
-          {
-            "title": "Germany women in Pot 1 for World Cup draw as Christian Wück says names don't matter",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qUlBGLWc4eHk1NGtUUUVtRmhHd25mdEloVHAwR3VOQmZzbEktak54MEFLTURPaFJDWWhqb2xzNVNteUQ1ZDE5WC05SFV4QUU?oc=5",
-            "sourceName": "懂球帝",
-            "sourceUrl": "https://m.dongqiudi.com",
-            "publishedAt": "2026-12-10T12:52:00.000Z",
-            "tier": "T2"
-          },
           {
             "title": "Christian Wück \"extremely\" annoyed as Germany women miss chance to rise to No. 2 in ranking",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BRGcwOUtOZ0JwVWV4YnJaZnFHSnQwb1RoWC1uY2FCZUpzWS1Sb3hER3VwUHA5aERtcjFjYjZCX0lBaDRJTHVqVFhmWjFhWkE?oc=5",
@@ -805,7 +802,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:15:38.633Z"
+        "fetchedAt": "2026-12-27T20:31:20.979Z"
       }
     },
     "IND": {
@@ -843,9 +840,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-27T15:15:41.356Z",
+      "fetchedAt": "2026-12-27T20:31:23.806Z",
       "status": "ok",
-      "filteredOut": 140,
+      "filteredOut": 139,
       "federationUrl": "https://the-aiff.com",
       "coach": {
         "status": "ok",
@@ -857,12 +854,14 @@
         "bio": "Crispin Chettri is an Indian football manager and former footballer, who is currently serving as the head coach of the India women's national football team. He also served as the head coach of the Indian women's club Odisha. He has also represented India at the youth level internationally.",
         "federationUrl": "https://the-aiff.com",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:15:44.020Z"
+        "fetchedAt": "2026-12-27T15:15:44.020Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Crispin%20Chettri%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
       }
     },
     "IRN": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:15:46.818Z",
+      "fetchedAt": "2026-12-27T20:31:29.287Z",
       "status": "ok",
       "filteredOut": 100,
       "federationUrl": "https://ffiri.ir",
@@ -885,14 +884,14 @@
             "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-27T15:15:49.659Z"
+        "fetchedAt": "2026-12-27T20:31:32.230Z"
       }
     },
     "JOR": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:15:52.256Z",
+      "fetchedAt": "2026-12-27T20:31:34.840Z",
       "status": "ok",
-      "filteredOut": 11,
+      "filteredOut": 10,
       "federationUrl": "https://jfa.jo",
       "coach": {
         "status": "ok",
@@ -904,7 +903,7 @@
         "bio": "Lamia Boumehdi is a Moroccan football manager and former player who is the head coach of the Jordan women's national team. She played as a attacker and has captained the Morocco women's national team.",
         "federationUrl": "https://jfa.jo",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:15:54.874Z"
+        "fetchedAt": "2026-12-27T20:31:37.309Z"
       }
     },
     "KOR": {
@@ -950,8 +949,8 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T05:24:08.105Z",
-      "status": "stale",
+      "fetchedAt": "2026-12-27T20:31:40.024Z",
+      "status": "ok",
       "filteredOut": 13,
       "federationUrl": "https://kfa.or.kr",
       "coach": {
@@ -981,15 +980,14 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:16:00.277Z"
-      },
-      "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=site%3Akfa.or.kr%20(%22women%22%20OR%20%22women's%22%20OR%20%22femenina%22%20OR%20%22feminina%22%20OR%20%22f%C3%A9minine%22%20OR%20%22Frauen%22%20OR%20%22kvinnor%22%20OR%20%22n%E1%BB%AF%22)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-27T20:31:42.507Z"
+      }
     },
     "MAS": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:16:02.915Z",
+      "fetchedAt": "2026-12-27T20:31:45.097Z",
       "status": "ok",
-      "filteredOut": 96,
+      "filteredOut": 95,
       "federationUrl": "https://fam.org.my",
       "coach": {
         "status": "ok",
@@ -1001,9 +999,7 @@
         "bio": null,
         "federationUrl": "https://fam.org.my",
         "articles": [],
-        "fetchedAt": "2026-12-27T05:24:15.926Z",
-        "stale": true,
-        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Joel%20Cornelli%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
+        "fetchedAt": "2026-12-27T20:31:47.930Z"
       }
     },
     "MEX": {
@@ -1049,9 +1045,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:08.781Z",
+      "fetchedAt": "2026-12-27T20:31:50.507Z",
       "status": "ok",
-      "filteredOut": 49,
+      "filteredOut": 48,
       "federationUrl": "https://fmf.mx",
       "coach": {
         "status": "ok",
@@ -1096,15 +1092,15 @@
             "tier": "T2"
           },
           {
-            "title": "Pedro López Sets His Squad: Charlyn Corral and América Stars Lead Mexico’s Women’s National Team Against Haiti",
-            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb01TdnU0d2ZHdlZGY2FhRG1XVjF0di1IdmNlZ0FJNy1MRjFGb0tyUWw2OWJNemt3MGJEeHB3LVNYSnNwRHpqNHd2SUU0Tno4MFJYRUNEa2pSZWJuVTIyeS1lYmpyakJ0eUxfLVhOQjM0SjdqUkRCdFpqckpKWXlyODl3Y2FfTnVxQjRFbHRCR2FtNF95WVh4REhvUnduekR0eG9KUUl1aWRHaEZOYVNUTGFtd0VFMUVSWmx4a2dzMmZDbksza1Blc3NYOXV1TXNmWWdTNHhEQ0hSNlZVd0ZoZkEtS1BXY2RDdHFocjVkQUFMSFR6cWc?oc=5",
+            "title": "Warning from Haiti: Pia Sundhage Throws Down the Gauntlet to Pedro López Before World Cup Showdown—Will El Tri Survive?",
+            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQT0xrSmJVdnRQMVRHVEM1UXh3YkJucU16RXotTEJ5MnM4SVN6aHRHdnJkZlRTbU9GOGpqdWRuTzVCa3hya002WWltUmZFaThFNTYzN3V4c282c1VTRmZ4TTlMRlYzOHdpOUZaeHVhXzJHTVE3WEdzMW5oREotTXBvV2RvdFZvcTZKYjc5N0FPN284WU4zQlI4RVBhQ0dTbE9VcWgzSjJfU09kMmVTdVZPNDZxeG9oSEhrcFVYb0NhRDczZjhtRzJJZkpWS0dxSS1uS3JDVG9hRmlZcm9lN09tQXFXUFd6WkZvNHRZelBBNVA2SnBpLVRuMXhUTjA5RTFmaXc?oc=5",
             "sourceName": "Soy Futbol",
             "sourceUrl": "https://www.soyfutbol.com",
-            "publishedAt": "2026-11-16T08:00:00.000Z",
+            "publishedAt": "2026-11-20T08:00:00.000Z",
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:16:11.513Z"
+        "fetchedAt": "2026-12-27T20:31:53.057Z"
       }
     },
     "MYA": {
@@ -1118,9 +1114,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:14.062Z",
+      "fetchedAt": "2026-12-27T20:31:55.581Z",
       "status": "ok",
-      "filteredOut": 16,
+      "filteredOut": 15,
       "federationUrl": "https://myanmarfootball.org",
       "coach": {
         "status": "ok",
@@ -1132,7 +1128,7 @@
         "bio": "Colin Bell is an English football manager and former player, who is the current manager of Myanmar women. He previously coached the South Korea women's national team when he led the team to the 2022 Women's Asian Cup where his team finished runner ups to China. He earned reputation when he won the 2014–15 UEFA Women's Champions League with 1. FFC Frankfurt.",
         "federationUrl": "https://myanmarfootball.org",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:16:17.061Z"
+        "fetchedAt": "2026-12-27T20:31:58.349Z"
       }
     },
     "NED": {
@@ -1146,7 +1142,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:19.605Z",
+      "fetchedAt": "2026-12-27T20:32:01.127Z",
       "status": "ok",
       "filteredOut": 37,
       "federationUrl": "https://knvb.nl",
@@ -1160,7 +1156,7 @@
         "bio": "Arjan Veurink, is a Dutch football coach who serves as the Manager of the Netherlands women's national team. He previously served as the head coach of FC Twente women and assistant coach of the Netherlands women's national football team.",
         "federationUrl": "https://knvb.nl",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:16:22.483Z"
+        "fetchedAt": "2026-12-27T20:32:03.809Z"
       }
     },
     "NGA": {
@@ -1230,7 +1226,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:25.351Z",
+      "fetchedAt": "2026-12-27T20:32:06.908Z",
       "status": "ok",
       "filteredOut": 140,
       "federationUrl": "https://thenff.com",
@@ -1261,7 +1257,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:16:28.141Z"
+        "fetchedAt": "2026-12-27T20:32:09.477Z"
       }
     },
     "NZL": {
@@ -1315,7 +1311,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:30.967Z",
+      "fetchedAt": "2026-12-27T20:32:12.623Z",
       "status": "ok",
       "filteredOut": 142,
       "federationUrl": "https://nzfootball.co.nz",
@@ -1362,7 +1358,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:16:33.538Z"
+        "fetchedAt": "2026-12-27T20:32:15.137Z"
       }
     },
     "PHI": {
@@ -1408,9 +1404,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:36.338Z",
+      "fetchedAt": "2026-12-27T20:32:18.057Z",
       "status": "ok",
-      "filteredOut": 137,
+      "filteredOut": 138,
       "federationUrl": "https://pff.org.ph",
       "coach": {
         "status": "ok",
@@ -1463,12 +1459,12 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:16:39.106Z"
+        "fetchedAt": "2026-12-27T20:32:20.592Z"
       }
     },
     "PRK": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:16:40.480Z",
+      "fetchedAt": "2026-12-27T20:32:21.981Z",
       "status": "ok",
       "filteredOut": 21,
       "federationUrl": null,
@@ -1482,7 +1478,7 @@
         "bio": null,
         "federationUrl": null,
         "articles": [],
-        "fetchedAt": "2026-12-27T15:16:42.987Z"
+        "fetchedAt": "2026-12-27T20:32:24.385Z"
       }
     },
     "SWE": {
@@ -1504,9 +1500,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:45.845Z",
+      "fetchedAt": "2026-12-27T20:32:27.662Z",
       "status": "ok",
-      "filteredOut": 34,
+      "filteredOut": 33,
       "federationUrl": "https://svenskfotboll.se",
       "coach": {
         "status": "ok",
@@ -1518,7 +1514,7 @@
         "bio": "Tony Gustavsson is a Swedish professional football manager and former player who is the head coach of the Sweden women's national team.",
         "federationUrl": "https://svenskfotboll.se",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:16:48.872Z"
+        "fetchedAt": "2026-12-27T20:32:30.588Z"
       }
     },
     "THA": {
@@ -1532,7 +1528,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:16:51.425Z",
+      "fetchedAt": "2026-12-27T20:32:33.093Z",
       "status": "ok",
       "filteredOut": 8,
       "federationUrl": "https://fat.or.th",
@@ -1546,12 +1542,12 @@
         "bio": "Natipong Sritong-In is a Thai-French football manager and former player who played as a striker. He is the head coach of the Thailand women.",
         "federationUrl": "https://fat.or.th",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:16:54.027Z"
+        "fetchedAt": "2026-12-27T20:32:35.553Z"
       }
     },
     "TPE": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:16:56.565Z",
+      "fetchedAt": "2026-12-27T20:32:38.084Z",
       "status": "ok",
       "filteredOut": 13,
       "federationUrl": "https://ctfa.com.tw",
@@ -1565,7 +1561,7 @@
         "bio": "Patrick De Wilde is a Belgian football coach.",
         "federationUrl": "https://ctfa.com.tw",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:16:59.292Z"
+        "fetchedAt": "2026-12-27T20:32:40.507Z"
       }
     },
     "USA": {
@@ -1575,7 +1571,7 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEcybDRpU0x2Tm5DZ2xrb3BPTFdUU0VQaGJVR0h0d3JkcjZFa0FJNzlXd0xVVWZDS2NuTHJjTVE5ZzJ2ckpoUkZGcGx2TWE0MFZYYTd0VktReVJlaWJHUUZqdlQwaFFPdUM4MTdOemhZc1d1MUFMQWlpYzBXRklzNDU2VVFkeUVhbmNFT2RYVE5Oc3hLZnFlTExKNlRuQVNWUy05N0tBcWY?oc=5",
           "sourceName": "US Soccer",
           "sourceUrl": "https://www.ussoccer.com",
-          "publishedAt": "2026-12-17T20:51:17.000Z",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
           "tier": "T1"
         },
         {
@@ -1605,7 +1601,7 @@
         {
           "title": "U.S. Women's National Team Learns Match Specifics for Group H Matches at FIFA Women's World Cup 2027, Will Play in Porto Alegre, São Paulo and Brasilia",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXNQSTE5aS16WlJKazJySVJuNWRwdld6WUg2dHJBQm1vcVhwQmFSMkR5LTFQYzhNZ3ZJQmdOY1FjWDg3X1N0aGZwZ1lvS2Z2LWU5RXBpQUpNc0FNbC1hWk91OThQRG9TN0FxdHFrbXJtaFRnMWFvVEZSNy1TUTZ4VHBSLXRXVk4zbXJzRlAzZW1Vcm1ReDBFcVFnZUZqSmpZSGdDX1kwVTZpWDVyUlp5SGhVRmhSRkxCLVpSNnp6aFE?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-12-11T08:00:00.000Z",
           "tier": "T1"
@@ -1613,7 +1609,7 @@
         {
           "title": "All the Groups & Teams for 2027 FIFA Women’s World Cup, Results from the Final Draw",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0wyQjJEVUYza0gyVm5jYVBOSllpQk9EQnV1RTZ6X0F1QTE3c25LamdMVkd5dnMyZ2NCRno1N2Nyb05IbHB0TGVBM25OZUpBRU8zaWQ5clpmUEJGOXpmMnYwTHJON2EzekdHd0FHY2tkQklFeURtLTBzWENUS2FyMEZHelhaOGFsUGh1VjRQYWJuSkNqUUN6c3Nhaw?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-12-11T08:00:00.000Z",
           "tier": "T1"
@@ -1635,7 +1631,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:02.192Z",
+      "fetchedAt": "2026-12-27T20:32:43.610Z",
       "status": "ok",
       "filteredOut": 129,
       "federationUrl": "https://ussoccer.com",
@@ -1644,7 +1640,7 @@
         "teamArticle": "United States women's national football team",
         "teamUrl": "https://en.wikipedia.org/wiki/United_States_women's_national_football_team",
         "federationUrl": "https://ussoccer.com",
-        "fetchedAt": "2026-12-27T15:17:03.438Z"
+        "fetchedAt": "2026-12-27T20:32:44.798Z"
       }
     },
     "UZB": {
@@ -1666,7 +1662,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:05.915Z",
+      "fetchedAt": "2026-12-27T20:32:47.333Z",
       "status": "ok",
       "filteredOut": 32,
       "federationUrl": "https://uzfa.uz",
@@ -1680,12 +1676,12 @@
         "bio": "Kotryna Kulbytė is a Lithuanian UEFA PRO-level football coach who currently leads the Uzbekistan women's national team. She also worked as football analyst, coaches instructor.",
         "federationUrl": "https://uzfa.uz",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:17:08.477Z"
+        "fetchedAt": "2026-12-27T20:32:50.606Z"
       }
     },
     "VIE": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:17:11.181Z",
+      "fetchedAt": "2026-12-27T20:32:53.365Z",
       "status": "ok",
       "filteredOut": 123,
       "federationUrl": "https://vff.org.vn",
@@ -1708,7 +1704,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:17:13.869Z"
+        "fetchedAt": "2026-12-27T20:32:55.779Z"
       }
     },
     "ARG": {
@@ -1746,7 +1742,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:16.390Z",
+      "fetchedAt": "2026-12-27T20:32:58.345Z",
       "status": "ok",
       "filteredOut": 24,
       "federationUrl": "https://afa.com.ar",
@@ -1760,7 +1756,7 @@
         "bio": "Germán Darío Portanova is an Argentine football manager and former player. He has played as a midfielder for clubs of Argentina, Chile, Paraguay and Spain. He currently manages the Argentina women's national team.",
         "federationUrl": "https://afa.com.ar",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:17:19.008Z"
+        "fetchedAt": "2026-12-27T20:33:00.812Z"
       }
     },
     "AUT": {
@@ -1774,9 +1770,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:21.525Z",
+      "fetchedAt": "2026-12-27T20:33:03.381Z",
       "status": "ok",
-      "filteredOut": 44,
+      "filteredOut": 43,
       "federationUrl": "https://oefb.at",
       "coach": {
         "status": "ok",
@@ -1788,7 +1784,7 @@
         "bio": "Lars Søndergaard is a Danish professional football manager and former player who last worked as manager of the Denmark women's national team.",
         "federationUrl": "https://oefb.at",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:17:24.230Z"
+        "fetchedAt": "2026-12-27T20:33:05.965Z"
       }
     },
     "CMR": {
@@ -1818,7 +1814,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:26.808Z",
+      "fetchedAt": "2026-12-27T20:33:08.692Z",
       "status": "ok",
       "filteredOut": 34,
       "federationUrl": "https://fecafootofficiel.com",
@@ -1873,7 +1869,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:17:29.557Z"
+        "fetchedAt": "2026-12-27T20:33:11.223Z"
       }
     },
     "DEN": {
@@ -1887,7 +1883,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:32.282Z",
+      "fetchedAt": "2026-12-27T20:33:13.880Z",
       "status": "ok",
       "filteredOut": 21,
       "federationUrl": "https://dbu.dk",
@@ -1910,7 +1906,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:17:34.916Z"
+        "fetchedAt": "2026-12-27T20:33:16.292Z"
       }
     },
     "ECU": {
@@ -1924,7 +1920,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:37.379Z",
+      "fetchedAt": "2026-12-27T20:33:18.842Z",
       "status": "ok",
       "filteredOut": 3,
       "federationUrl": "https://ecuafutbol.org",
@@ -1938,12 +1934,12 @@
         "bio": "Eva Mariana Espejo Pinzón is a Mexican professional football manager who is the current manager of the Ecuador women's national football team.",
         "federationUrl": "https://ecuafutbol.org",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:17:39.953Z"
+        "fetchedAt": "2026-12-27T20:33:21.292Z"
       }
     },
     "GUM": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:17:42.398Z",
+      "fetchedAt": "2026-12-27T20:33:23.781Z",
       "status": "ok",
       "filteredOut": 25,
       "federationUrl": "https://guamfootball.com",
@@ -1957,7 +1953,7 @@
         "bio": null,
         "federationUrl": "https://guamfootball.com",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:17:44.852Z"
+        "fetchedAt": "2026-12-27T20:33:26.192Z"
       }
     },
     "HKG": {
@@ -1971,9 +1967,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:47.540Z",
+      "fetchedAt": "2026-12-27T20:33:29.042Z",
       "status": "ok",
-      "filteredOut": 121,
+      "filteredOut": 119,
       "federationUrl": "https://hkfa.com",
       "coach": {
         "status": "ok",
@@ -1985,7 +1981,7 @@
         "bio": "José Ricardo Rambo is a Brazilian football coach. He works for football development in Hong Kong after retiring from professional football. He is the former player and manager of Rangers (HKG). He was also the head coach of Sun Hei and China League One club Guangdong Sunray Cave previously. He is currently the head coach of Hong Kong women's national football team.",
         "federationUrl": "https://hkfa.com",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:17:50.097Z"
+        "fetchedAt": "2026-12-27T20:33:31.566Z"
       }
     },
     "ITA": {
@@ -2031,6 +2027,14 @@
           "tier": "T1"
         },
         {
+          "title": "FIGC renews its commitment to combating violence against women",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT0xNNUFlT2NMZ05iR3lGVk1GT2dRQ1JiOWVuNWpGaV9DNm9yMjJRR1NqTFpXR3QtWi16UFpLaWxOcmd3VzFqcU1GbWNVTjJEczNCbkFuQzE2bGVCNDFodHQydEFtMnc4cFhtc0M5UERhWnhVZE5jNS1WcG5QODNTTGN5X1RfSmpiQUgxbFFYaGYyTXlBN2VPRU1zSjc2UWlQRXJGTUozRQ?oc=5",
+          "sourceName": "FIGC",
+          "sourceUrl": "https://www.figc.it",
+          "publishedAt": "2026-11-25T08:00:00.000Z",
+          "tier": "T1"
+        },
+        {
           "title": "Italy vs. Finland and the Women's Super Cup: Taranto becomes the capital of women's football. Soncin: \"Incredible enthusiasm\". Cappelletti: \"A unique event\"",
           "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVVdDMTFYcm9KVllxUDZQTTZ2RGoxbjVJYUs0cUtORDRsU0kzLVVUOEpmN0dfNHhEN0VXbk1sNG9pMGYzSDhBaHVJNmNTVUJQd1BDRHJzTXNzQ3lKc0hjMFJWaUI0bTZJNk94TG5QSTQ5dFVySFlSQ0tobi1EN0ZiNDNwNEVYLTJuUHc2a19CdEJMcTRWRGFJXy1jeG9zdDZLNzllWDhkQTduODdjdUtjY3ZlNmFIUm81b1NHellJTEd2ZzdIdGFLVGJ3MUp3Q0dLdmdGWWptRjg4Vm5yaEJTZlFEUW1Scnc3VFFXYTA5VmZHSll6VEhTQ1JjVU5XeG1qeFJUSUw4UGpoNWlMTDJOM2tNQ0tqWXFHV2U0Qkx0RTFQdw?oc=5",
           "sourceName": "FIGC",
@@ -2045,19 +2049,11 @@
           "sourceUrl": "https://www.figc.it",
           "publishedAt": "2026-11-17T08:00:00.000Z",
           "tier": "T1"
-        },
-        {
-          "title": "Italy’s women’s football coach: “Too many stereotypes still hold girls back”",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEhSX2R5clRvRDJ4b0lCLUI3QnB1dzhTZkJuc0dGb0VjRHZYV3pxRjd5Wm1sMV9mVG11OFJaUE51ZUdiQ3loOWJaemM4OFExTElPNnlIeXY1U0I3N3RvdDZFVnY1VkZGVlRfUk5Na2N1OVFmOVV0WlZjb1U1WW9vU0FIcUxlbkljVEpBS2ljamlLNmxfc0F5aFRoT2lXVVJ2SWRmVlNVRjByU1BFanRwd1RDNmYxOW9JeG1KanB5VkFUSmtBY21oTW14QkhqVHFFY2k5SkdPbGwwV2ZuRC1XUWl3?oc=5",
-          "sourceName": "la Repubblica",
-          "sourceUrl": "https://www.repubblica.it",
-          "publishedAt": "2026-12-12T08:00:00.000Z",
-          "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:52.867Z",
+      "fetchedAt": "2026-12-27T20:33:34.485Z",
       "status": "ok",
-      "filteredOut": 114,
+      "filteredOut": 113,
       "federationUrl": "https://figc.it",
       "coach": {
         "status": "ok",
@@ -2078,7 +2074,7 @@
             "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-27T15:17:55.598Z"
+        "fetchedAt": "2026-12-27T20:33:37.052Z"
       }
     },
     "MAR": {
@@ -2148,9 +2144,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:17:58.249Z",
+      "fetchedAt": "2026-12-27T20:33:39.719Z",
       "status": "ok",
-      "filteredOut": 77,
+      "filteredOut": 74,
       "federationUrl": "https://frmf.ma",
       "coach": {
         "status": "ok",
@@ -2171,7 +2167,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:18:00.927Z"
+        "fetchedAt": "2026-12-27T20:33:42.135Z"
       }
     },
     "NOR": {
@@ -2185,9 +2181,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:18:03.842Z",
+      "fetchedAt": "2026-12-27T20:33:45.126Z",
       "status": "ok",
-      "filteredOut": 63,
+      "filteredOut": 64,
       "federationUrl": "https://fotball.no",
       "coach": {
         "status": "ok",
@@ -2224,12 +2220,12 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:18:06.595Z"
+        "fetchedAt": "2026-12-27T20:33:47.656Z"
       }
     },
     "PAR": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:18:09.066Z",
+      "fetchedAt": "2026-12-27T20:33:50.178Z",
       "status": "ok",
       "filteredOut": 6,
       "federationUrl": "https://apf.org.py",
@@ -2243,7 +2239,7 @@
         "bio": null,
         "federationUrl": "https://apf.org.py",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:18:12.535Z"
+        "fetchedAt": "2026-12-27T20:33:52.976Z"
       }
     },
     "POL": {
@@ -2281,7 +2277,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:18:15.146Z",
+      "fetchedAt": "2026-12-27T20:33:55.677Z",
       "status": "ok",
       "filteredOut": 106,
       "federationUrl": "https://pzpn.pl",
@@ -2336,7 +2332,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-27T15:18:17.719Z"
+        "fetchedAt": "2026-12-27T20:33:58.323Z"
       }
     },
     "SIN": {
@@ -2347,6 +2343,14 @@
           "sourceName": "Football Association of Singapore (FAS)",
           "sourceUrl": "https://fas.org.sg",
           "publishedAt": "2026-12-21T13:30:28.000Z",
+          "tier": "T1"
+        },
+        {
+          "title": "We will find a way: Izyani Noorghani’s fight for Women’s football",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zbVQwQzhLZjFUV1Z3YUlvRjZ4ai1XMG10RFVhaDJhMVY2S29jd3JGRF90TzN2bzFyc2RhVWRyYXVFWlQ2QmNlWlVRUUc5b3EzZnlWbFN3?oc=5",
+          "sourceName": "Football Association of Singapore (FAS)",
+          "sourceUrl": "https://fas.org.sg",
+          "publishedAt": "2026-12-17T20:08:15.000Z",
           "tier": "T1"
         },
         {
@@ -2398,9 +2402,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-27T15:18:20.444Z",
+      "fetchedAt": "2026-12-27T20:34:01.145Z",
       "status": "ok",
-      "filteredOut": 117,
+      "filteredOut": 116,
       "federationUrl": "https://fas.org.sg",
       "coach": {
         "status": "ok",
@@ -2412,14 +2416,14 @@
         "bio": "Mihoko Ishida  is a retired Japanese footballer who played for Arsenal. Since retiring from professional football Ishida has become a professional singer. In 2022 Isidia was hired as the assistant coach of Yokohama FC Seagulls, and was made head coach the next season.",
         "federationUrl": "https://fas.org.sg",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:18:23.115Z"
+        "fetchedAt": "2026-12-27T20:34:03.549Z"
       }
     },
     "ZAM": {
       "items": [],
-      "fetchedAt": "2026-12-27T15:18:25.926Z",
+      "fetchedAt": "2026-12-27T20:34:06.403Z",
       "status": "ok",
-      "filteredOut": 46,
+      "filteredOut": 45,
       "federationUrl": "https://fazfootball.com",
       "coach": {
         "status": "ok",
@@ -2431,7 +2435,7 @@
         "bio": "Nora Häuptle is a Swiss football manager and former player who is in charge of the Zambia women's national team since 4 January 2025.",
         "federationUrl": "https://fazfootball.com",
         "articles": [],
-        "fetchedAt": "2026-12-27T15:18:28.732Z"
+        "fetchedAt": "2026-12-27T20:34:09.055Z"
       }
     }
   }

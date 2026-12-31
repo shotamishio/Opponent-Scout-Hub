@@ -1,9 +1,9 @@
 {
   "category": "u17",
-  "generatedAt": "2026-12-30T22:08:37.023Z",
+  "generatedAt": "2026-12-31T06:06:41.971Z",
   "successCount": 42,
   "totalCount": 42,
-  "itemCount": 108,
+  "itemCount": 109,
   "officialCount": 67,
   "emptyCount": 18,
   "coachCount": 35,
@@ -23,7 +23,7 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2RpZ0VtQXF6RDMtN0cyRFNya0J1VDl5czRzU0tYeGJ5VXRLZmpZeVo3Rk5Nak50cXJyS0R4ZU5xZ0RGcDlONkdRMnI2Nnp0TkNGbUpLTmtjeW55djc0Qi1hZFJTSl8tXzh2Tk1NUGdDN0Rjb0VCcV9OX3FwOTFjd2VYbzBtNl9wYjJZekpDN2hWU2st?oc=5",
           "sourceName": "Football Australia",
           "sourceUrl": "https://footballaustralia.com.au",
-          "publishedAt": "2026-12-19T05:05:49.000Z",
+          "publishedAt": "2026-12-19T08:00:00.000Z",
           "tier": "T1"
         },
         {
@@ -75,7 +75,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:05:16.240Z",
+      "fetchedAt": "2026-12-31T06:03:24.560Z",
       "status": "ok",
       "filteredOut": 86,
       "federationUrl": "https://footballaustralia.com.au",
@@ -100,9 +100,17 @@
           {
             "title": "LOCAL COLLEGE ATHLETE UPDATE: Michael Cooper",
             "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR2VyemxBQ3E3cng5SzlXYzdUamRBNkNEQW95d09CS1g4TF85TmpKVU4wSkgzUG9ZMVBVRmg0UXdVeUFtNFZtRVVtcEZCcXpXdnNkWm90cUlpTGtUakx3V2xob3ZPOWRLN3BuVmhnOE9JeTBXS0dpbFM2czByNjZERS1UX3NVOThOeUNabHJkR1dsczNHRmFQaWMwRFcxUVBLUm5GUTUzSUVTM0s4WGNpWGt3NEhXeS14cFZPaFAwejR0dmFZRUVqWjVKVQ?oc=5",
-            "sourceName": "News and Tribune",
+            "sourceName": "newsandtribune.com",
             "sourceUrl": "https://www.newsandtribune.com",
             "publishedAt": "2026-12-03T08:00:00.000Z",
+            "tier": "T2"
+          },
+          {
+            "title": "Michael Cooper: transfer news, market value (ETV) and stats",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10LURIQTdyZmh3RVlDTG5sTXJ1SExJWi1TbjluekctMXdQVjktS1I1d0VNNDRBbUJwRGpheUxhTUxMV2tWREtjUU14NE9HamZSc3pPRWFlVXFDRFNCa0dsMlcxNFBKeWNDZ0c4?oc=5",
+            "sourceName": "www.footballtransfers.com",
+            "sourceUrl": "https://www.footballtransfers.com",
+            "publishedAt": "2026-12-01T08:00:00.000Z",
             "tier": "T2"
           },
           {
@@ -120,17 +128,9 @@
             "sourceUrl": "https://www.bbc.com",
             "publishedAt": "2026-09-14T07:00:00.000Z",
             "tier": "T2"
-          },
-          {
-            "title": "Michael Cooper leads way as Sheffield United show more character than quality to claim away win",
-            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUU8wb1l6WXNxNlRJZnJjYlFibk9FMWsxZ3E5VUFoSEhjY0VkWElfdVE4VkdmWlZuVE91LWRpRE9EdkdvN2NNUFEwbVpTUFZub2s3T21aVmFJTUZ6WXRlbmdzbTVldHVKRUZGOTl0VHJuTk50SERFNHltcmE3SFR2ZHBTU0JpRm1VdkI4X2Q3M1FuVGd6a1QyQkRzT3lROXFWVzdPSFVXSGM4bkpvRkpublgyWGVjdTRYV3RZejU1Y3EzdHNuaFZkTmFDYk4tTC1YbF9TRjVKYW1mbUkxRHpzaGdZc01UWGdsSUJnWEVqVk5hd2VkSVFGUGJPcw?oc=5",
-            "sourceName": "Yorkshire Post",
-            "sourceUrl": "https://www.yorkshirepost.co.uk",
-            "publishedAt": "2026-09-08T07:00:00.000Z",
-            "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:05:19.077Z"
+        "fetchedAt": "2026-12-31T06:03:27.403Z"
       }
     },
     "BAN": {
@@ -160,9 +160,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:05:21.803Z",
+      "fetchedAt": "2026-12-31T06:03:30.012Z",
       "status": "ok",
-      "filteredOut": 65,
+      "filteredOut": 62,
       "federationUrl": "https://bff.com.bd",
       "coach": {
         "status": "ok",
@@ -174,19 +174,11 @@
         "bio": null,
         "federationUrl": "https://bff.com.bd",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:05:24.803Z"
+        "fetchedAt": "2026-12-31T06:03:32.838Z"
       }
     },
     "BRA": {
       "items": [
-        {
-          "title": "Corinthians trio Clara Izabela, Nara Macedo and Mari Marques called up by Brazil U17 women",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96a1NaVV9aYW5JQ0J5ZEJ2ZGZoNVpXSkJtVVpYMUs1cFFqcUtya2U3RVpfdVJTRFBuaG1sSkxldzRZQTlKQW5mUlFHUVJUTEU?oc=5",
-          "sourceName": "懂球帝",
-          "sourceUrl": "https://m.dongqiudi.com",
-          "publishedAt": "2026-11-25T00:16:00.000Z",
-          "tier": "T2"
-        },
         {
           "title": "Rilany Silva calls up 30 for Brazil women’s U17 training at Granja Comary",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONTBrSHIwQ1pJLWJmcFBKTmZjdER6ZmlTbEdSaTM4WU1mdmJ2TjFzbThSeHpHdUV1aFBwdnB4eHlycXFWVDB2cFdMMjNsLVpmdnBrdXVYV2hCcDlPdTNMNE5BNzNCNkRDMTUzR0RZb3h6UkxpTnlPUjVremsxWHV0VktWS0QtX1pIQ2FGZlRqeTJQMWUwcGtDUUpWTXIwUktSc1BuMjFn?oc=5",
@@ -196,7 +188,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:05:27.475Z",
+      "fetchedAt": "2026-12-31T06:03:35.367Z",
       "status": "ok",
       "filteredOut": 30,
       "federationUrl": "https://cbf.com.br",
@@ -210,6 +202,14 @@
         "bio": "Simone Gomes Jatobá, commonly known as Simone, is a Brazilian football coach and former player. She was appointed coach of the Brazil women's national under-17 football team in August 2019.",
         "federationUrl": "https://cbf.com.br",
         "articles": [
+          {
+            "title": "Paradiso: Simone Inzaghi could be the right name for Napoli, two Champions League finals",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAweWUtZ0tsWUhrdkZWRVlwMWtDWUJkTmt2Zk52OGRjWElEYXUtLUJoTnBVX0QzMnowX0QzS0hxRGZuUmdpd00ybVJVU0dGbWM?oc=5",
+            "sourceName": "懂球帝",
+            "sourceUrl": "https://m.dongqiudi.com",
+            "publishedAt": "2026-12-30T22:02:00.000Z",
+            "tier": "T2"
+          },
           {
             "title": "Simone Inzaghi's agent: No discussions about the future, he just wants to win",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdU9fRWRpRWdsbjRVbXlJdy1FaU9ZRFpYOUdrd0t6VDlDMDlHOXlDU1A3ajFGU0drMklHSXA3VmwwVlczdW40djl3b2p3MXJJYzEzYXMxTEZiSk5XcFpmelp0M2xudmFWZ2xkQUoybUdHY3FZMXcydWdpbTF5QnVQbWE1SkwwaUYwdjdyWkllY05FbW9Q?oc=5",
@@ -241,17 +241,9 @@
             "sourceUrl": "https://www.foxsports.com",
             "publishedAt": "2026-12-28T10:53:09.000Z",
             "tier": "T2"
-          },
-          {
-            "title": "Simone Wosencroft - All-Area Girls\\' Soccer Player of the Year",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONDB5dm9BQ0RxNVNfR0FXYTBRbnFoeGwxVEFuWWw5ai0yRHVzaUtfNUJpS01rSHI1WTllRHBFalVSUlViZmtubXBrTzFXaFk5M1lsMXM4d3EtOW9Ranh0T3JuTFVDWXlZWjNnc3VlRmdlS2I2dmNyZmUxVjJtVEEyeERNUmdHSGtGVlJqS1NJQ3dIVWFuTWNXLVA0cw?oc=5",
-            "sourceName": "The Day",
-            "sourceUrl": "https://theday.com",
-            "publishedAt": "2026-12-28T04:59:30.000Z",
-            "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:05:30.157Z"
+        "fetchedAt": "2026-12-31T06:03:37.998Z"
       }
     },
     "CAN": {
@@ -321,7 +313,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:05:32.942Z",
+      "fetchedAt": "2026-12-31T06:03:40.684Z",
       "status": "ok",
       "filteredOut": 75,
       "federationUrl": "https://canadasoccer.com",
@@ -335,12 +327,12 @@
         "bio": null,
         "federationUrl": "https://canadasoccer.com",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:05:35.284Z"
+        "fetchedAt": "2026-12-31T06:03:43.023Z"
       }
     },
     "CHN": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:05:37.927Z",
+      "fetchedAt": "2026-12-31T06:03:45.596Z",
       "status": "ok",
       "filteredOut": 7,
       "federationUrl": "https://thecfa.cn",
@@ -363,12 +355,12 @@
             "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-30T22:05:40.273Z"
+        "fetchedAt": "2026-12-31T06:03:47.991Z"
       }
     },
     "COL": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:05:42.908Z",
+      "fetchedAt": "2026-12-31T06:03:50.561Z",
       "status": "ok",
       "filteredOut": 3,
       "federationUrl": "https://fcf.com.co",
@@ -382,7 +374,9 @@
         "bio": null,
         "federationUrl": "https://fcf.com.co",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:05:45.214Z"
+        "fetchedAt": "2026-12-30T22:05:45.214Z",
+        "stale": true,
+        "lastError": "Google News RSS request failed: 429 https://news.google.com/rss/search?q=%22Carlos%20Paniagua%22%20(football%20OR%20soccer)&hl=en-US&gl=US&ceid=US:en"
       }
     },
     "ENG": {
@@ -452,9 +446,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:05:47.983Z",
+      "fetchedAt": "2026-12-31T06:03:55.646Z",
       "status": "ok",
-      "filteredOut": 94,
+      "filteredOut": 93,
       "federationUrl": "https://thefa.com",
       "coach": {
         "status": "ok",
@@ -466,14 +460,14 @@
         "bio": null,
         "federationUrl": "https://thefa.com",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:05:50.300Z"
+        "fetchedAt": "2026-12-31T06:03:58.023Z"
       }
     },
     "ESP": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:05:52.911Z",
+      "fetchedAt": "2026-12-31T06:04:00.590Z",
       "status": "ok",
-      "filteredOut": 46,
+      "filteredOut": 47,
       "federationUrl": "https://rfef.es",
       "coach": {
         "status": "ok",
@@ -485,12 +479,12 @@
         "bio": "Milagros \"Mila\" Martínez Domínguez is a Spanish football manager.",
         "federationUrl": "https://rfef.es",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:05:55.220Z"
+        "fetchedAt": "2026-12-31T06:04:03.022Z"
       }
     },
     "FRA": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:05:57.933Z",
+      "fetchedAt": "2026-12-31T06:04:05.623Z",
       "status": "ok",
       "filteredOut": 102,
       "federationUrl": "https://fff.fr",
@@ -504,14 +498,14 @@
         "bio": "Cécile Locatelli is a French former footballer who played as a defender for Lyon of the Division 1 Féminine.",
         "federationUrl": "https://fff.fr",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:00.257Z"
+        "fetchedAt": "2026-12-31T06:04:08.020Z"
       }
     },
     "GER": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:06:03.055Z",
+      "fetchedAt": "2026-12-31T06:04:10.737Z",
       "status": "ok",
-      "filteredOut": 103,
+      "filteredOut": 104,
       "federationUrl": "https://dfb.de",
       "coach": {
         "status": "ok",
@@ -523,7 +517,7 @@
         "bio": null,
         "federationUrl": "https://dfb.de",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:05.476Z"
+        "fetchedAt": "2026-12-31T06:04:13.106Z"
       }
     },
     "IND": {
@@ -593,9 +587,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:08.455Z",
+      "fetchedAt": "2026-12-31T06:04:15.890Z",
       "status": "ok",
-      "filteredOut": 108,
+      "filteredOut": 109,
       "federationUrl": "https://the-aiff.com",
       "coach": {
         "status": "ok",
@@ -640,7 +634,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:06:10.819Z"
+        "fetchedAt": "2026-12-31T06:04:18.286Z"
       }
     },
     "IRN": {
@@ -662,6 +656,14 @@
           "tier": "T2"
         },
         {
+          "title": "Iran U17 women’s football team set for CAFA 2026",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRlNZYkd2bFNyMW5WTmJDemk0cVBGRm40dW9WbEtvbE5ZMUJHNWkwOWhjRFpfelNFWWF4emg3bERDZzZjNGZBa1dZQ2YwakFuWjNWOUxfZ0tHZ1FDYlJrVmdPZUpJRGc3dno0NXpfQm5aSTNwN191TG4zaWJqckkyRlM5dkU5N19nT0YydFBDemFEZw?oc=5",
+          "sourceName": "Tehran Times",
+          "sourceUrl": "https://www.tehrantimes.com",
+          "publishedAt": "2026-08-15T07:00:00.000Z",
+          "tier": "T2"
+        },
+        {
           "title": "Iran’s AFC U17 Women Asian Cup 2026 Qualifiers fixtures revealed",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzhheG1aT3VMam5OcnlhanVtbEJoajZKdDU0Y3M0V085NHRhdFgtUjdoUXJYOHhrSmtOVWppbU5oWGVZWWI1aXJycW9CSHVoYTllcGFJSk5FZDIyUmRYX2xGWnBrc2ZBU2hoUGk5bHhXWEZ5c1lldGxPazJjblk1aENvMnVMVURSRWhIZWhaS0JiOU4tdzJNWWowenkzMk9Dd01PQTFNZw?oc=5",
           "sourceName": "Tehran Times",
@@ -670,7 +672,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:13.428Z",
+      "fetchedAt": "2026-12-31T06:04:20.776Z",
       "status": "ok",
       "filteredOut": 0,
       "federationUrl": "https://ffiri.ir",
@@ -684,7 +686,7 @@
         "bio": null,
         "federationUrl": "https://ffiri.ir",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:15.704Z"
+        "fetchedAt": "2026-12-31T06:04:23.124Z"
       }
     },
     "JOR": {
@@ -698,7 +700,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:18.336Z",
+      "fetchedAt": "2026-12-31T06:04:25.644Z",
       "status": "ok",
       "filteredOut": 0,
       "federationUrl": "https://jfa.jo",
@@ -712,7 +714,7 @@
         "bio": null,
         "federationUrl": "https://jfa.jo",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:20.642Z"
+        "fetchedAt": "2026-12-31T06:04:27.977Z"
       }
     },
     "KOR": {
@@ -734,7 +736,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:23.241Z",
+      "fetchedAt": "2026-12-31T06:04:30.525Z",
       "status": "ok",
       "filteredOut": 11,
       "federationUrl": "https://kfa.or.kr",
@@ -748,6 +750,14 @@
         "bio": null,
         "federationUrl": "https://kfa.or.kr",
         "articles": [
+          {
+            "title": "Kim Eun-jung's U-21 Team Faces Mexico with Kim Yegeon Starting",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVdOdGZHVEdVWXdvX0xlZ1dHZHN0WElGcFhxNGFWOXlXZ3FDZHBoT2U4Rjd1UDFsbktPOEFieUJUQ0plSWdTZ3lkXzluc0NFY0x0MUU1aUpQY3JpR3M0dlZ4clNpNUNSaUYwUWZkVkc5WHlpbWw3TWJoZER3bkVpcDFHYXhRQQ?oc=5",
+            "sourceName": "조선일보",
+            "sourceUrl": "https://www.chosun.com",
+            "publishedAt": "2026-11-17T08:00:00.000Z",
+            "tier": "T2"
+          },
           {
             "title": "Kim Eun-jung's U-21 Team Dominates Powerhouse Mexico in 0-0 Draw, Flashing Attack but Lacking Clinical Finish",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8ta3BMS1JzUHdHX0RCQ0VrQ0IwMlozM0NSd21WOXBqUGVNWUJWbnMwRHVLaWFmV3pzTFZxY1lwdkctemwtZ0wzRmhUbk4tZ3dRT1RBaWhxQ09Ia0VsMGpSTHByVkRNSng2QjNKM1B3?oc=5",
@@ -779,17 +789,9 @@
             "sourceUrl": "https://www.chosun.com",
             "publishedAt": "2026-11-16T08:00:00.000Z",
             "tier": "T2"
-          },
-          {
-            "title": "Kim Eun-jung Squad Faces Injury Blow Ahead of Friendly Matches; Jeon Min-gyu and Ha Jeong-woo Dropped",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBINzhuQVdpSjRGVHJzSEVGOHlSajlYbGpkVlZMYTMtd2ppc19mTEVhWW02UWFEYjRCV2Q5QnpaYkl2bmQ1QTlFSXBvSnpDYzFiSThPQm1uNDk0Z3lmN3liVWxvVjNkTHdWazZ3ZXpn?oc=5",
-            "sourceName": "news.sbs.co.kr",
-            "sourceUrl": "https://news.sbs.co.kr",
-            "publishedAt": "2026-11-12T08:00:00.000Z",
-            "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:06:25.623Z"
+        "fetchedAt": "2026-12-31T06:04:32.898Z"
       }
     },
     "MAS": {
@@ -835,7 +837,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:28.204Z",
+      "fetchedAt": "2026-12-31T06:04:35.386Z",
       "status": "ok",
       "filteredOut": 11,
       "federationUrl": "https://fam.org.my",
@@ -844,7 +846,7 @@
         "teamArticle": "Football Association of Malaysia",
         "teamUrl": "https://en.wikipedia.org/wiki/Football_Association_of_Malaysia",
         "federationUrl": "https://fam.org.my",
-        "fetchedAt": "2026-12-30T22:06:29.325Z"
+        "fetchedAt": "2026-12-31T06:04:36.527Z"
       }
     },
     "MEX": {
@@ -882,7 +884,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:31.966Z",
+      "fetchedAt": "2026-12-31T06:04:39.034Z",
       "status": "ok",
       "filteredOut": 7,
       "federationUrl": "https://fmf.mx",
@@ -896,12 +898,12 @@
         "bio": "Miguel Ángel Gamero Villalobos is a Mexican manager who is the current manager of Mexico U–17 women.",
         "federationUrl": "https://fmf.mx",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:34.279Z"
+        "fetchedAt": "2026-12-31T06:04:41.383Z"
       }
     },
     "MYA": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:06:36.822Z",
+      "fetchedAt": "2026-12-31T06:04:43.863Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://myanmarfootball.org",
@@ -910,12 +912,12 @@
         "teamArticle": "Myanmar women's national under-17 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Myanmar_women's_national_under-17_football_team",
         "federationUrl": "https://myanmarfootball.org",
-        "fetchedAt": "2026-12-30T22:06:37.912Z"
+        "fetchedAt": "2026-12-31T06:04:45.039Z"
       }
     },
     "NED": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:06:40.470Z",
+      "fetchedAt": "2026-12-31T06:04:47.530Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://knvb.nl",
@@ -929,7 +931,7 @@
         "bio": null,
         "federationUrl": "https://knvb.nl",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:42.773Z"
+        "fetchedAt": "2026-12-31T06:04:49.863Z"
       }
     },
     "NGA": {
@@ -999,7 +1001,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:45.749Z",
+      "fetchedAt": "2026-12-31T06:04:52.654Z",
       "status": "ok",
       "filteredOut": 93,
       "federationUrl": "https://thenff.com",
@@ -1054,7 +1056,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:06:48.157Z"
+        "fetchedAt": "2026-12-31T06:04:55.110Z"
       }
     },
     "NZL": {
@@ -1092,7 +1094,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:50.872Z",
+      "fetchedAt": "2026-12-31T06:04:57.765Z",
       "status": "ok",
       "filteredOut": 105,
       "federationUrl": "https://nzfootball.co.nz",
@@ -1106,7 +1108,7 @@
         "bio": null,
         "federationUrl": "https://nzfootball.co.nz",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:06:53.208Z"
+        "fetchedAt": "2026-12-31T06:05:00.144Z"
       }
     },
     "PHI": {
@@ -1144,7 +1146,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:55.998Z",
+      "fetchedAt": "2026-12-31T06:05:02.879Z",
       "status": "ok",
       "filteredOut": 101,
       "federationUrl": "https://pff.org.ph",
@@ -1153,7 +1155,7 @@
         "teamArticle": "Philippines women's national under-17 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Philippines_women's_national_under-17_football_team",
         "federationUrl": "https://pff.org.ph",
-        "fetchedAt": "2026-12-30T22:06:57.088Z"
+        "fetchedAt": "2026-12-31T06:05:04.035Z"
       }
     },
     "PRK": {
@@ -1167,7 +1169,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:06:58.502Z",
+      "fetchedAt": "2026-12-31T06:05:05.391Z",
       "status": "ok",
       "filteredOut": 9,
       "federationUrl": null,
@@ -1176,12 +1178,12 @@
         "teamArticle": "North Korea women's national under-17 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/North_Korea_women's_national_under-17_football_team",
         "federationUrl": null,
-        "fetchedAt": "2026-12-30T22:06:59.575Z"
+        "fetchedAt": "2026-12-31T06:05:06.506Z"
       }
     },
     "SWE": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:02.135Z",
+      "fetchedAt": "2026-12-31T06:05:08.981Z",
       "status": "ok",
       "filteredOut": 1,
       "federationUrl": "https://svenskfotboll.se",
@@ -1190,14 +1192,14 @@
         "teamArticle": "Sweden women's national under-17 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Sweden_women's_national_under-17_football_team",
         "federationUrl": "https://svenskfotboll.se",
-        "fetchedAt": "2026-12-30T22:07:03.219Z"
+        "fetchedAt": "2026-12-31T06:05:10.093Z"
       }
     },
     "THA": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:05.810Z",
+      "fetchedAt": "2026-12-31T06:05:12.569Z",
       "status": "ok",
-      "filteredOut": 8,
+      "filteredOut": 9,
       "federationUrl": "https://fat.or.th",
       "coach": {
         "status": "ok",
@@ -1209,12 +1211,12 @@
         "bio": "Thidarat Wiwasukhu is a Thai football manager and former player, who is the assistant coach of the Thailand.",
         "federationUrl": "https://fat.or.th",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:08.128Z"
+        "fetchedAt": "2026-12-31T06:05:14.912Z"
       }
     },
     "TPE": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:10.704Z",
+      "fetchedAt": "2026-12-31T06:05:17.393Z",
       "status": "ok",
       "filteredOut": 1,
       "federationUrl": "https://ctfa.com.tw",
@@ -1228,7 +1230,7 @@
         "bio": null,
         "federationUrl": "https://ctfa.com.tw",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:13.567Z"
+        "fetchedAt": "2026-12-31T06:05:19.963Z"
       }
     },
     "USA": {
@@ -1276,7 +1278,7 @@
         {
           "title": "Tournament Notes: U.S. Under-17 WNT Takes on Spain in Round of 16 at 2026 FIFA U-17 Women's World Cup",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0RzN1diTWpUZzhhMkdKVUlybjJPclpjQTA2OV9BTVpiVDZhOWJ6MWJUVHNqdmNSekNhZThVYlRKZG53N1l3d0IxaFQzc3poMG5VNU5FbGd5Y09jT3p2TGRQbmFoYjI3cXpJNmllS2ZfTUpDeXNZSERWSzU0aWZUMHV0MlFIZjhwbXhEUzg3STZJeWtsVVUycXBsMHV5VzVrLXhfM1lFRm9Zcm41YjZOMTZxOXY3TGVzcXI1OUtyQTdLQQ?oc=5",
-          "sourceName": "U.S. Soccer",
+          "sourceName": "US Soccer",
           "sourceUrl": "https://ussoccer.com",
           "publishedAt": "2026-10-29T07:00:00.000Z",
           "tier": "T1"
@@ -1298,9 +1300,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:07:16.426Z",
+      "fetchedAt": "2026-12-31T06:05:22.703Z",
       "status": "ok",
-      "filteredOut": 100,
+      "filteredOut": 102,
       "federationUrl": "https://ussoccer.com",
       "coach": {
         "status": "ok",
@@ -1329,7 +1331,7 @@
             "tier": "T1"
           }
         ],
-        "fetchedAt": "2026-12-30T22:07:18.949Z"
+        "fetchedAt": "2026-12-31T06:05:25.081Z"
       }
     },
     "UZB": {
@@ -1343,7 +1345,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:07:21.526Z",
+      "fetchedAt": "2026-12-31T06:05:27.550Z",
       "status": "ok",
       "filteredOut": 1,
       "federationUrl": "https://uzfa.uz",
@@ -1357,7 +1359,7 @@
         "bio": null,
         "federationUrl": "https://uzfa.uz",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:23.869Z"
+        "fetchedAt": "2026-12-31T06:05:29.898Z"
       }
     },
     "VIE": {
@@ -1427,7 +1429,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:07:26.616Z",
+      "fetchedAt": "2026-12-31T06:05:32.590Z",
       "status": "ok",
       "filteredOut": 102,
       "federationUrl": "https://vff.org.vn",
@@ -1441,7 +1443,7 @@
         "bio": null,
         "federationUrl": "https://vff.org.vn",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:28.957Z"
+        "fetchedAt": "2026-12-31T06:05:34.934Z"
       }
     },
     "ARG": {
@@ -1455,9 +1457,9 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:07:31.547Z",
+      "fetchedAt": "2026-12-31T06:05:37.432Z",
       "status": "ok",
-      "filteredOut": 4,
+      "filteredOut": 5,
       "federationUrl": "https://afa.com.ar",
       "coach": {
         "status": "ok",
@@ -1469,14 +1471,14 @@
         "bio": null,
         "federationUrl": "https://afa.com.ar",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:33.892Z"
+        "fetchedAt": "2026-12-31T06:05:39.783Z"
       }
     },
     "AUT": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:36.495Z",
+      "fetchedAt": "2026-12-31T06:05:42.300Z",
       "status": "ok",
-      "filteredOut": 20,
+      "filteredOut": 22,
       "federationUrl": "https://oefb.at",
       "coach": {
         "status": "ok",
@@ -1488,7 +1490,7 @@
         "bio": null,
         "federationUrl": "https://oefb.at",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:38.821Z"
+        "fetchedAt": "2026-12-31T06:05:44.646Z"
       }
     },
     "CMR": {
@@ -1502,7 +1504,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:07:41.384Z",
+      "fetchedAt": "2026-12-31T06:05:47.190Z",
       "status": "ok",
       "filteredOut": 8,
       "federationUrl": "https://fecafootofficiel.com",
@@ -1511,12 +1513,12 @@
         "teamArticle": "Cameroon women's national under-17 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Cameroon_women's_national_under-17_football_team",
         "federationUrl": "https://fecafootofficiel.com",
-        "fetchedAt": "2026-12-30T22:07:42.470Z"
+        "fetchedAt": "2026-12-31T06:05:48.349Z"
       }
     },
     "DEN": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:45.053Z",
+      "fetchedAt": "2026-12-31T06:05:50.848Z",
       "status": "ok",
       "filteredOut": 3,
       "federationUrl": "https://dbu.dk",
@@ -1530,12 +1532,12 @@
         "bio": null,
         "federationUrl": "https://dbu.dk",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:47.380Z"
+        "fetchedAt": "2026-12-31T06:05:53.183Z"
       }
     },
     "ECU": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:49.948Z",
+      "fetchedAt": "2026-12-31T06:05:55.640Z",
       "status": "ok",
       "filteredOut": 0,
       "federationUrl": "https://ecuafutbol.org",
@@ -1549,12 +1551,12 @@
         "bio": null,
         "federationUrl": "https://ecuafutbol.org",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:52.290Z"
+        "fetchedAt": "2026-12-31T06:05:58.006Z"
       }
     },
     "GUM": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:54.872Z",
+      "fetchedAt": "2026-12-31T06:06:00.460Z",
       "status": "ok",
       "filteredOut": 9,
       "federationUrl": "https://guamfootball.com",
@@ -1568,14 +1570,14 @@
         "bio": null,
         "federationUrl": "https://guamfootball.com",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:07:57.228Z"
+        "fetchedAt": "2026-12-31T06:06:02.805Z"
       }
     },
     "HKG": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:07:59.934Z",
+      "fetchedAt": "2026-12-31T06:06:05.399Z",
       "status": "ok",
-      "filteredOut": 39,
+      "filteredOut": 37,
       "federationUrl": "https://hkfa.com",
       "coach": {
         "status": "ok",
@@ -1587,7 +1589,7 @@
         "bio": null,
         "federationUrl": "https://hkfa.com",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:08:02.302Z"
+        "fetchedAt": "2026-12-31T06:06:07.758Z"
       }
     },
     "ITA": {
@@ -1609,9 +1611,9 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:08:04.974Z",
+      "fetchedAt": "2026-12-31T06:06:10.347Z",
       "status": "ok",
-      "filteredOut": 74,
+      "filteredOut": 71,
       "federationUrl": "https://figc.it",
       "coach": {
         "status": "ok",
@@ -1664,7 +1666,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:08:07.288Z"
+        "fetchedAt": "2026-12-31T06:06:12.673Z"
       }
     },
     "MAR": {
@@ -1718,15 +1720,23 @@
           "tier": "T2"
         },
         {
-          "title": "Morocco U-17 women thrash New Zealand 4-0 in World Cup opener - HESPRESS English",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXY5NkkwaFFLN2s4RDRQQlVlVWYwbm45YVV6dk9KVHVJZEdOVU1GaEd2a1NBeDNJRVYwZWgxZi16VlNKeGhUM0pFLUVmU3BIb2p2S1g3UlFYSE80Q01VSThMaFpocjVGYUtRVFF5V21IaXhTbUQ4XzZua1V6b25MMHFpVExrRnd0OFd6WjdwcHRsRGM1N191cW5JUmJEZw?oc=5",
+          "title": "Morocco U17 Women Qualify for World Cup Round of 16",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzBydWZJUWZuTl8yR1VSVVQxODNpZ2xWUXJSZzFteGZKVndqTDZvWUtidm8xWGw1SHduTkxERExLTk1LVkN1b2hLVk5JRGY0NXlLS0NNSC01TjJ0bVFPMlRPQUVjNnNmVEtNRFk1TFhhUzUxQzZlSDNpMm52dGZmaUZVdE9SNVJrbjhkbmxscE93dzFJT3hzT1VGeVVicEUtQUE?oc=5",
+          "sourceName": "Morocco World News",
+          "sourceUrl": "https://www.moroccoworldnews.com",
+          "publishedAt": "2026-10-24T07:00:00.000Z",
+          "tier": "T2"
+        },
+        {
+          "title": "Morocco advances to U-17 FIFA Women's World Cup Ro16 - HESPRESS English",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNVFvTjNydDdycFJ2T2U1dzRLZ0RPYW5fNF9ORFRub1dXY3plYnkxVVNGak82VE1QV0JfR2JvU1d4akJTUUhzYjdPVUI4R3EzSHlWck0wVnJHS2FScE9uX1NjWENfZFpPeEFiVFFlcDhiUWlaaEUzeXlGQTRPZ0pWQXpwVExiUGJHQjFjOWUwUW8?oc=5",
           "sourceName": "HESPRESS English - Morocco News",
           "sourceUrl": "https://en.hespress.com",
-          "publishedAt": "2026-10-17T07:00:00.000Z",
+          "publishedAt": "2026-10-24T07:00:00.000Z",
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:08:09.850Z",
+      "fetchedAt": "2026-12-31T06:06:15.182Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://frmf.ma",
@@ -1740,12 +1750,12 @@
         "bio": null,
         "federationUrl": "https://frmf.ma",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:08:12.158Z"
+        "fetchedAt": "2026-12-31T06:06:17.516Z"
       }
     },
     "NOR": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:08:14.848Z",
+      "fetchedAt": "2026-12-31T06:06:20.026Z",
       "status": "ok",
       "filteredOut": 2,
       "federationUrl": "https://fotball.no",
@@ -1768,12 +1778,12 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:08:17.188Z"
+        "fetchedAt": "2026-12-31T06:06:22.389Z"
       }
     },
     "PAR": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:08:19.715Z",
+      "fetchedAt": "2026-12-31T06:06:24.904Z",
       "status": "ok",
       "filteredOut": 1,
       "federationUrl": "https://apf.org.py",
@@ -1782,12 +1792,12 @@
         "teamArticle": "Paraguay women's national under-17 football team",
         "teamUrl": "https://en.wikipedia.org/wiki/Paraguay_women's_national_under-17_football_team",
         "federationUrl": "https://apf.org.py",
-        "fetchedAt": "2026-12-30T22:08:20.823Z"
+        "fetchedAt": "2026-12-31T06:06:26.055Z"
       }
     },
     "POL": {
       "items": [],
-      "fetchedAt": "2026-12-30T22:08:23.515Z",
+      "fetchedAt": "2026-12-31T06:06:28.714Z",
       "status": "ok",
       "filteredOut": 101,
       "federationUrl": "https://pzpn.pl",
@@ -1810,7 +1820,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:08:25.838Z"
+        "fetchedAt": "2026-12-31T06:06:31.036Z"
       }
     },
     "SIN": {
@@ -1880,7 +1890,7 @@
           "tier": "T1"
         }
       ],
-      "fetchedAt": "2026-12-30T22:08:28.724Z",
+      "fetchedAt": "2026-12-31T06:06:33.711Z",
       "status": "ok",
       "filteredOut": 92,
       "federationUrl": "https://fas.org.sg",
@@ -1894,7 +1904,7 @@
         "bio": null,
         "federationUrl": "https://fas.org.sg",
         "articles": [],
-        "fetchedAt": "2026-12-30T22:08:31.076Z"
+        "fetchedAt": "2026-12-31T06:06:36.103Z"
       }
     },
     "ZAM": {
@@ -1924,7 +1934,7 @@
           "tier": "T2"
         }
       ],
-      "fetchedAt": "2026-12-30T22:08:33.660Z",
+      "fetchedAt": "2026-12-31T06:06:38.570Z",
       "status": "ok",
       "filteredOut": 10,
       "federationUrl": "https://fazfootball.com",
@@ -1971,7 +1981,7 @@
             "tier": "T2"
           }
         ],
-        "fetchedAt": "2026-12-30T22:08:36.022Z"
+        "fetchedAt": "2026-12-31T06:06:40.971Z"
       }
     }
   }
